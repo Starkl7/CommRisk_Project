@@ -1,0 +1,251 @@
+EX-99
+2
+exhibit_99-1.htm
+MONTHLY NOTEHOLDER'S STATEMENT
+MONTHLY NOTEHOLDER'S STATEMENT
+WORLD
+FINANCIAL NETWORK CREDIT CARD
+MASTER
+NOTE TRUST
+SERIES
+2019-C
+Pursuant to the Master Indenture, dated as of August 1, 2001, (as amended and supplemented, the "Indenture") between World
+Financial Network Credit Card Master Note Trust (the "Issuer") and U.S. Bank National Association, as indenture trustee (the "Indenture
+Trustee"), the 2019-C Indenture Supplement, dated as of September 18, 2019 (the "Indenture
+Supplement"), Comenity Bank, as Servicer (the "Servicer") under the Transfer and Servicing Agreement, dated as of August 1, 2001 (as
+amended, the "Transferor and Servicing Agreement") between the Servicer, WFN Credit Company, LLC, as Transferor and the Issuer, is
+required to prepare certain information each month regarding current distributions to the Noteholders and the performance as of the Trust
+during the previous month.
+The information required to be prepared with respect to the Distribution Date of September 15, 2022 and with respect to the performance of the Trust during the month of August 2022 is set forth below.
+Capitalized terms herein are defined in the Indenture and the Indenture Supplements.
+Monthly
+Period:
+Aug-22
+Determination
+Date:
+9/13/2022
+Distribution
+Date:
+9/15/2022
+Number
+of Days in Period:
+31
+Number
+of Days in Month:
+31
+Record
+Date:
+8/31/2022
+I. DEAL PARAMETERS
+Series 2019-C
+(a) Class A Initial Note Principal Balance
+600,000,000.00
+(b) Class M Initial Note Principal Balance
+53,425,000.00
+(c) Class B Initial Note Principal Balance
+30,822,000.00
+(d) Class C Initial Note Principal Balance
+$
+0.00
+(e) Class D Initial Note Principal Balance
+$
+0.00
+(f) Total Initial Note Principal Balance
+$
+684,247,000.00
+(g) Initial Excess Collateral Amount
+$
+137,672,000.00
+(h) Class A Initial Note Principal Balance %
+73.00
+@@@
+MASTER NOTE TRUST
+SERIES 2019-C
+III. RECEIVABLES IN THE TRUST
+(a) Beginning of the Month Principal Receivables
+$
+6,159,838,109.11
+(b) Collection of Principal Receivables
+$
+829,766,897.01
+(c) Defaulted Receivables (principal charge-offs):
+$
+32,644,050.24
+(d) Dilution (Principal net of Debit Adjustments):
+$
+57,911,142.16
+(e) Sales (principal receivables generated):
+$
+849,406,035.73
+(f) Net (Removal)/Addition of Principal Receivables:
+$
+0.00
+(g) End of Month Principal Receivables (a - b - c - d +
+e + f)
+$
+6,088,922,055.43
+(h) Recoveries of previously Charged-off Receivables:
+$
+5,934,310.01
+(i) Beginning of the Month Finance Charge Receivables
+$
+234,985,713.40
+(j) End of the Month Finance Charge Receivables
+$
+253,877,975.02
+IV.RECEIVABLES PERFORMANCE SUMMARY
+COLLECTIONS:
+(a) Collections of Principal Receivables
+$
+829,766,897.01
+(b) Collections of Finance Charge Receivables
+$
+156,481,997.56
+(c) Total Collections (a+b).
+$
+986,248,894.57
+(d) Monthly Payment Rate (% of Beginning Principal
+Receivables)
+16.01
+%
+DELINQUENCIES AND LOSSES1:
+PRINCIPAL
+% OF PRINCIPAL
+End of the month delinquencies:
+RECEIVABLES
+RECEIVABLES
+ACCOUNTS
+% OF
+(e) 1-30 days delinquent (CA1)
+$
+311,872,585.07
+5.12
+%
+506,306
+1.66
+%
+(f) 31-60 days delinquent (CA2)
+$
+110,186,942.78
+1.81
+%
+179,525
+0.59
+%
+(g) 61-90 days delinquent (CA3)
+$
+71,866,746.90
+1.18
+%
+113,423
+0.37
+%
+(h) 91-120 days delinquent (CA4)
+$
+53,008,843.49
+0.87
+%
+79,321
+0.26
+%
+(i) 121-150 days delinquent (CA5)
+$
+40,971,308.71
+0.67
+%
+61,576
+0.20
+%
+(j) 151+ days delinquent (CA6)
+$
+29,987,812.94
+0.49
+%
+42,554
+0.14
+%
+(k) Total delinquencies (e +f + g + h + i + j)
+$
+617,894,239.89
+10.15
+%
+982,705
+3.22
+%
+(l) Total 60+ days delinquent
+$
+195,834,712.04
+3.22
+%
+(m) Lowest Delinquency Trigger (all series)
+9.50
+%
+(n) Investor Requests for Communications
+None
+CHARGE-OFFS1:
+(o) Number of Charged-Off Accounts
+46,706
+(p) Gross Charge-Offs (principal charge-offs):
+$
+32,644,050.24
+(q) Number of Charged-Off Accounts with Recoveries
+37,591
+(r) Recoveries (includes principal, finance charges and
+fees)
+$
+5,934,310.01
+(s) Gross Principal Charge-Off Rate
+(% of Total Principal Receivables - End of Monthly Period) - annualized
+(i) Current
+6.43
+%
+(ii) Prior Monthly Period
+5.18
+%
+(iii) Two Months Prior Monthly Period
+6.39
+%
+(iv) Three Months Prior Monthly Period
+6.23
+%
+(v) Three -Month Average
+6.00
+%
+(vi) Four-Month Average
+6.06
+%
+(t) Net Principal Charge-Offs (Gross Charge-Offs -
+recoveries)
+$
+26,709,740.23
+(u) Net Principal Charge-Off Rate
+(% of Total Principal Receivables - End of Monthly Period) - annualized
+(i) Current
+5.26
+%
+(ii) Prior Monthly Period
+4.19
+%
+(iii) Two Months Prior Monthly Period
+5.15
+%
+(iv) Three Months Prior Monthly Period
+4.95
+%
+(v) Three -Month Average
+4.87
+%
+(vi) Four-Month Average
+4.89
+%
+(v) Average Net Charge Off (net principal
+charge-offs/number of charged-off accounts)
+$
+571.87
+@@@
+(Finance charge collections allocable to each series
+divided by the collateral amount)
+(e) Gross Portfolio Yield (current month)2
+36.30
+%
+(f) Gross Portfolio Yield (prior month)2

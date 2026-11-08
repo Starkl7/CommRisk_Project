@@ -1,0 +1,269 @@
+EX-99.1
+2
+exhibit_99-1.htm
+MONTHLY NOTEHOLDER'S STATEMENT
+MONTHLY NOTEHOLDER'S STATEMENT
+WORLD FINANCIAL NETWORK CREDIT CARD
+MASTER NOTE TRUST
+SERIES 2012-D, SERIES 2015-B, SERIES 2016-A, SERIES
+2016-C, SERIES 2017-A, SERIES 2017-B, SERIES 2017-C, SERIES 2018-A, SERIES 2018-B, SERIES 2018-C and SERIES 2019-A
+Pursuant to the Master Indenture, dated as of
+August 1, 2001, (as amended and supplemented, the "Indenture") between World Financial Network Credit Card Master Note Trust (the "Issuer") and MUFG Union Bank, N.A., as indenture trustee (the "Indenture
+Trustee"), the 2012-D Indenture Supplement, dated as of October 5, 2012, the 2015-B Indenture Supplement, dated as of August 21, 2015, the 2016-A Indenture Supplement, dated as of July 27, 2016, the 2016-C
+Indenture Supplement, dated as of November 3, 2016, the 2017-A Indenture Supplement, dated as of May 22, 2017, the 2017-B Indenture Supplement, dated as of August 16, 2017, the 2017-C Indenture Supplement,
+dated as of November 15, 2017, the 2018-A Indenture Supplement, dated as of February 28, 2018, the 2018-B Indenture Supplement, dated as of September 27, 2018, the 2018-C Indenture Supplement, dated as of
+November 7, 2018, and the 2019-A Indenture Supplement, dated as of February 20, 2019
+(each, an "Indenture Supplement"), Comenity Bank, as Servicer (the "Servicer") under the Transfer and Servicing Agreement, dated as of August 1, 2001 (as amended, the "Transferor and Servicing Agreement")
+between the Servicer, WFN Credit Company, LLC, as Transferor and the Issuer, is required to prepare certain information each month regarding current distributions to the Noteholders and the performance as of
+the Trust during the previous month. The information required to be prepared with respect to the Distribution Date of May 15, 2019 and with respect to the performance of the Trust during the month of April
+2019 is set forth below. Capitalized terms used herein are defined in the Indenture and the Indenture Supplements.
+Monthly Period:
+Apr-19
+Determination Date:
+5/13/2019
+Distribution Date:
+5/15/2019
+Number of Days in Period:
+30
+Number of Days in Month:
+30
+Record Date:
+4/30/2019
+I. DEAL PARAMETERS
+Series 2012-D
+Series 2015-B
+Series 2016-A
+Series 2016-C
+Series 2017-A
+Series 2017-B
+Series 2017-C
+Series 2018-A
+Series 2018-B
+Series 2018-C
+Series 2019-A
+(a) Class A Initial Note Principal Balance
+$
+350,000,000.00
+$
+475,000,000.00
+$
+650,000,000.00
+$
+350,000,000.00
+$
+400,000,000.00
+$
+400,000,000.00
+$
+550,000,000.00
+$
+525,000,000.00
+@@@
+SERIES 2012-D, SERIES 2015-B, SERIES
+2016-A, SERIES 2016-C, SERIES 2017-A, SERIES 2017-B, SERIES 2017-C, SERIES 2018-A, SERIES 2018-B, SERIES 2018-C and SERIES 2019-A
+III. RECEIVABLES IN THE TRUST
+(a) Beginning of the Month Principal Receivables
+$
+7,339,847,486.17
+(b) Collection of Principal Receivables
+$
+906,248,039.46
+(c) Defaulted Receivables (principal charge-offs):
+$
+66,242,077.69
+(d) Dilution (Principal net of Debit Adjustments):
+$
+98,082,631.52
+(e) Sales (principal receivables generated):
+$
+1,068,637,228.80
+(f) Net (Removal)/Addition of Principal Receivables:
+$
+0.00
+(g) End of Month Principal Receivables (a - b - c - d + e + f)
+$
+7,337,911,966.30
+(h) Recoveries of previously Charged-off Receivables:
+$
+9,515,202.42
+(i) Beginning of the Month Finance Charge Receivables
+$
+316,605,216.22
+(j) End of the Month Finance Charge Receivables
+$
+312,553,421.79
+IV.RECEIVABLES PERFORMANCE SUMMARY
+COLLECTIONS:
+(a) Collections of Principal Receivables
+$
+906,248,039.46
+(b) Collections of Finance Charge Receivables
+$
+211,072,179.62
+(c) Total Collections (a+b).
+$
+1,117,320,219.08
+(d) Monthly Payment Rate (% of Beginning Principal Receivables)
+15.22
+%
+DELINQUENCIES AND LOSSES:
+PRINCIPAL
+% OF PRINCIPAL
+% OF
+End of the month delinquencies:
+RECEIVABLES
+RECEIVABLES
+ACCOUNTS
+ACCOUNTS
+(e) 1-30 days delinquent (CA1)
+$
+375,767,972.95
+5.12
+%
+692,673
+1.15
+%
+(f) 31-60 days delinquent (CA2)
+$
+115,988,215.96
+1.58
+%
+196,298
+0.33
+%
+(g) 61-90 days delinquent (CA3)
+$
+90,001,452.88
+1.23
+%
+150,059
+0.25
+%
+(h) 91-120 days delinquent (CA4)
+$
+79,228,982.83
+1.08
+%
+132,750
+0.22
+%
+(i) 121-150 days delinquent (CA5)
+$
+65,830,536.43
+0.90
+%
+108,959
+0.18
+%
+(j) 151+ days delinquent (CA6)
+$
+58,938,051.84
+0.80
+%
+101,424
+0.17
+%
+(k) Total delinquencies (e +f + g + h + i + j)
+$
+785,755,212.89
+10.71
+%
+1,382,163
+2.30
+%
+(l) Total 60+ days delinquent
+$
+293,999,023.98
+4.01
+%
+(m) Lowest Delinquency Trigger (all series)
+9.50
+%
+(n) Investor Requests for Communications
+None
+CHARGE-OFFS:
+(o) Number of Charged-Off Accounts
+113,607
+(p) Gross Charge-Offs (principal charge-offs):
+$
+66,242,077.69
+(q) Number of Charged-Off Accounts with Recoveries
+94,050
+(r) Recoveries (includes principal, finance charges and fees)
+$
+9,515,202.42
+(s) Gross Principal Charge-Off Rate
+(% of
+Total Principal Receivables - End of Monthly Period) - annualized
+(i) Current
+10.83
+%
+(ii) Prior Monthly Period
+11.08
+%
+(iii) Two Months Prior Monthly Period
+10.84
+%
+(iv) Three Months Prior Monthly Period
+10.83
+%
+(v) Three -Month Average
+10.92
+%
+(vi) Four-Month Average
+10.89
+%
+(t) Net Principal Charge-Offs (Gross Charge-Offs - recoveries)
+$
+56,726,875.27
+(u) Net Principal Charge-Off Rate
+(% of
+Total Principal Receivables - End of Monthly Period) - annualized
+(i) Current
+9.28
+%
+(ii) Prior Monthly Period
+9.37
+%
+(iii) Two Months Prior Monthly Period
+9.19
+%
+(iv) Three Months Prior Monthly Period
+9.44
+%
+(v) Three -Month Average
+9.28
+%
+(vi) Four-Month Average
+9.32
+%
+(v) Average Net Charge Off (net principal charge-offs/number of charged-off accounts)
+$
+499.33
+@@@
+Portfolio Yield
+(Finance charge collections allocable to each series divided by collateral amounts plus amounts on deposit in the principal accumulation account)
+(e) Gross Portfolio Yield (current month)
+34.56
+%
+34.55
+%
+34.55
+%
+34.55
+%
+34.55
+%
+34.55
+%
+34.55
+%
+34.55
+%
+34.55
+%
+34.55
+%
+34.55
+%
+(f) Gross Portfolio Yield (prior month)

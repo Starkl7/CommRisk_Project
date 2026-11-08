@@ -1,0 +1,259 @@
+EX-99.1
+2
+exhibit_99-1.htm
+MONTHLY NOTEHOLDER'S STATEMENT
+MONTHLY NOTEHOLDER'S STATEMENT
+WORLD FINANCIAL NETWORK CREDIT CARD
+MASTER NOTE TRUST
+SERIES 2011-B, SERIES 2012-A, SERIES 2012-B, SERIES 2012-C, SERIES 2012-D, SERIES 2013-A, SERIES 2013-B, SERIES 2014-A, SERIES 2014-C, SERIES 2015-A, SERIES 2015-B and SERIES 2015-C
+Pursuant to the Master Indenture, dated as of August 1, 2001, (as amended and supplemented, the "Indenture") between World Financial Network Credit Card Master Note Trust (the "Issuer") and Union Bank, National Association, as Indenture Trustee (the "Indenture Trustee"), the 2011-B Indenture Supplement, dated as of December 9, 2011, the 2012-A Indenture Supplement, dated as of April 12, 2012, the 2012-B Indenture Supplement, dated as of July 19, 2012, the 2012-C Indenture Supplement, dated as of July 19, 2012, the 2012-D Indenture Supplement, dated as of October 5, 2012, the 2013-A Indenture Supplement, dated as of February 20, 2013, the 2013-B Indenture Supplement, dated as ot May 21, 2013, the 2014-A Indenture Supplement, dated as of February 19, 2014, the 2014-C Indenture Supplement, dated as of November 7, 2014, the 2015-A Indenture Supplement, dated as of April 17, 2015, the 2015-B Indenture Supplement, dated as of August 21, 2015 and the 2015-C Indenture Supplement, dated as of October 27, 2015 (each, an "Indenture Supplement"), Comenity Bank (formerly known as World Financial Network Bank), as Servicer (the "Servicer") under the Transfer and Servicing Agreement, dated as of August 1, 2001 (as amended, the "Transferor and Servicing Agreement") between the Servicer, WFN Credit Company, LLC, as Transferor and the Issuer, is required to prepare certain information each month regarding current distributions to the Noteholders and the performance as of the Trust during the previous month. Capitalized terms used herein are defined in the Indenture and the Indenture Supplements. The information required to be prepared with respect to the Distribution Date of January 15, 2016 and with respect to the performance of the Trust during the month of December 2015 is set forth below.
+Monthly Period:
+Dec-15
+Determination Date:
+1/13/2016
+Distribution Date:
+1/15/2016
+Number of Days in Period:
+31
+Number of Days in Month:
+31
+Record Date:
+12/31/2015
+I. DEAL PARAMETERS
+Series 2011-B
+Series 2012-A
+Series 2012-B
+Series 2012-C
+Series 2012-D
+Series 2013-A
+Series 2013-B
+Series 2014-A
+Series 2014-C
+Series 2015-A
+Series 2015-B
+Series 2015-C
+(a) Class A Initial Note Principal Balance
+$
+100,000,000.00
+$
+412,500,000.00
+$
+325,000,000.00
+$
+200,000,000.00
+$
+350,000,000.00
+$
+375,000,000.00
+$
+500,000,000.00
+$
+450,000,000.00
+$
+325,000,000.00
+$
+360,000,000.00
+$
+475,000,000.00
+$
+300,000,000.00
+(b) Class M Initial Note Principal Balance
+@@@
+MASTER NOTE TRUST
+SERIES 2011-B, SERIES 2012-A, SERIES 2012-B, SERIES 2012-C, SERIES 2012-D, SERIES 2013-A, SERIES 2013-B, SERIES 2014-A, SERIES 2014-C, SERIES 2015-A, SERIES 2015-B and SERIES 2015-C
+III. RECEIVABLES IN THE TRUST
+(a) Beginning of the Month Principal Receivables
+$
+6,555,469,391.87
+(b) Collection of Principal Receivables
+$
+1,021,746,621.47
+(c) Defaulted Receivables (principal charge-offs):
+$
+45,896,676.88
+(d) Dilution (Principal net of Debit Adjustments):
+$
+161,263,852.33
+(e) Sales (principal receivables generated):
+$
+1,736,513,263.04
+(f) Net (Removal)/Addition of Principal Receivables:
+$
+0.00
+(g) End of Month Principal Receivables (a - b - c - d + e + f)
+$
+7,063,075,504.23
+(h) Recoveries of previously Charged-off Receivables:
+$
+20,473,922.76
+(i) Beginning of the Month Finance Charge Receivables
+$
+261,318,814.97
+(j) End of the Month Finance Charge Receivables
+$
+270,231,770.75
+IV.RECEIVABLES PERFORMANCE SUMMARY
+COLLECTIONS:
+(a) Collections of Principal Receivables
+$
+1,021,746,621.47
+(b) Collections of Finance Charge Receivables
+$
+185,584,349.58
+(c) Total Collections (a+b).
+$
+1,207,330,971.05
+(d) Monthly Payment Rate (% of Beginning Principal Receivables)
+18.42
+%
+DELINQUENCIES AND LOSSES:
+PRINCIPAL
+% OF PRINCIPAL
+% OF
+End of the month delinquencies:
+RECEIVABLES
+RECEIVABLES
+ACCOUNTS
+ACCOUNTS
+(e) 1-30 days delinquent (CA1)
+$
+328,587,528.49
+4.65
+%
+728,180
+1.02
+%
+(f) 31-60 days delinquent (CA2)
+$
+102,556,832.22
+1.45
+%
+227,149
+0.32
+%
+(g) 61-90 days delinquent (CA3)
+$
+70,934,316.79
+1.00
+%
+154,145
+0.22
+%
+(h) 91-120 days delinquent (CA4)
+$
+58,841,510.83
+0.83
+%
+130,625
+0.18
+%
+(i) 121-150 days delinquent (CA5)
+$
+49,422,047.25
+0.70
+%
+112,748
+0.16
+%
+(j) 151+ days delinquent (CA6)
+$
+42,181,598.41
+0.60
+%
+97,591
+0.14
+%
+(k) Total delinquencies (e +f + g + h + i + j)
+$
+652,523,833.99
+9.24
+%
+1,450,438
+2.04
+%
+CHARGE-OFFS:
+(l) Number of Charged-Off Accounts
+105,668
+(m) Gross Charge-Offs (principal charge-offs):
+$
+45,896,676.88
+(n) Number of Charged-Off Accounts with Recoveries
+321,191
+(o) Recoveries (includes principal, finance charges and fees)
+$
+20,473,922.76
+(p) Gross Principal Charge-Off Rate
+(% of Total Principal Receivables - End of Monthly Period) - annualized
+(i) Current
+7.80
+%
+(ii) Prior Monthly Period
+8.29
+%
+(iii) Two Months Prior Monthly Period
+8.58
+%
+(iv) Three Months Prior Monthly Period
+6.97
+%
+(v) Three -Month Average
+8.22
+%
+(vi) Four-Month Average
+7.91
+%
+(q) Net Principal Charge-Offs (Gross Charge-Offs - recoveries)
+$
+25,422,754.12
+(r) Net Principal Charge-Off Rate
+(% of Total Principal Receivables - End of Monthly Period) - annualized
+(i) Current
+4.32
+%
+(ii) Prior Monthly Period
+5.76
+%
+(iii) Two Months Prior Monthly Period
+6.05
+%
+(iv) Three Months Prior Monthly Period
+4.77
+%
+(v) Three -Month Average
+5.38
+%
+(vi) Four-Month Average
+5.22
+%
+(s) Average Net Charge Off (net principal charge-offs/number of charged-off accounts)
+$
+240.59
+@@@
+Gross Portfolio Yield
+(Finance charge collections allocable to each series divided by collateral amounts plus amounts on deposit in the principal accumulation account)
+(e) Gross Portfolio Yield (current month)
+32.85
+%
+32.84
+%
+32.84
+%
+32.84
+%
+32.84
+%
+32.84
+%
+32.84
+%
+32.84
+%
+32.84
+%
+32.84
+%
+32.84
+%
+32.84
+%
+(f) Gross Portfolio Yield (prior month)

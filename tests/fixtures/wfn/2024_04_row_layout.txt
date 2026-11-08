@@ -1,0 +1,126 @@
+EX-99.1
+2
+exhibit991.htm
+EX-99.1
+Document
+MONTHLY NOTEHOLDER'S STATEMENT
+WORLD FINANCIAL NETWORK CREDIT CARD
+MASTER NOTE TRUST SERIES 2023-A
+Pursuant to the Master Indenture, dated as of August 1, 2001 (as amended and supplemented, the "Indenture"), between World Financial Network Credit Card Master Note Trust (the "Issuer") and U.S. Bank National Association, as indenture trustee (the "Indenture Trustee"), as supplemented by the Series 2023-A Indenture Supplement, dated as of May 16, 2023 (the "Indenture Supplement"), Comenity Bank, as Servicer (the "Servicer") under the Transfer and Servicing Agreement, dated as of August 1, 2001 (as amended, the "Transferor and Servicing Agreement"), among the Servicer, WFN Credit Company, LLC, as Transferor, and the Issuer, is required to prepare certain information each month regarding current distributions to the Noteholders and the performance of the Trust during the previous month.
+The information required to be prepared with respect to the Distribution Date of May 15, 2024 and with respect to the performance of the Trust during the month of April 2024 is set forth below. Capitalized terms herein are defined in the Indenture and the Indenture Supplement.
+Monthly Period: | Apr-24 | No. of Days in Period: | 30
+Determination Date: | 5/13/2024 | No. of Days in Month: | 30
+Distribution Date: | 5/15/2024 | Record Date: | 4/30/2024
+I. DEAL PARAMETERS | Series 2023-A
+(a) Class A Initial Note Principal Balance | $350,000,000.00
+(b) Class M Initial Note Principal Balance | $31,165,000.00
+(c) Class B Initial Note Principal Balance | $17,980,000.00
+(d) Class C Initial Note Principal Balance | $0.00
+(e) Total Initial Note Principal Balance | $399,145,000.00
+(f) Initial Excess Collateral Amount | $80,309,000.00
+(g) Class A Initial Note Principal Balance % | 73.00 | %
+(h) Class M Initial Note Principal Balance % | 6.50 | %
+(i) Class B Initial Note Principal Balance % | 3.75 | %
+(j) Class C Initial Note Principal Balance %, if applicable | 0.00 | %
+(k) Excess Collateral Amount % | 16.75 | %
+(l) Required Retained Transferor Percentage | 4.00 | %
+(m) Additional Minimum Transferor % (2% Nov-Jan; 0% otherwise) | 0.00 | %
+(n) Class A Note Interest Rate | 5.02 | %
+(o) Class A Swap Rate, if applicable
+(p) Class A Swap Rate plus Spread, if applicable
+(q) Class A Margin, if applicable
+(r) Class M Note Interest Rate | 5.27 | %
+(s) Class M Swap Rate, if applicable
+(t) Class M Swap Rate plus Spread, if applicable
+(u) Class B Note Interest Rate | 0.00 | %
+(v) Class B Swap Rate, if applicable
+(w) Class B Swap Rate plus Spread, if applicable
+(x) Class C Note Interest Rate, if applicable | 0.00 | %
+(y) Class C Swap Rate, if applicable
+(z) Class C Swap Rate plus Spread, if applicable
+(aa) Servicing Fee Percentage | 2.00 | %
+MONTHLY NOTEHOLDER'S STATEMENT
+WORLD FINANCIAL NETWORK CREDIT CARD
+MASTER NOTE TRUST SERIES 2023-A
+II. COLLATERAL AMOUNTS AND ALLOCATION PERCENTAGES | Series 2023-A
+(a) Initial Collateral Amount | $479,454,000.00
+(b) Initial Excess Collateral Amount | $80,309,000.00
+(c) Principal Payments made to Noteholders | $0.00
+(d) Principal Accumulation Account Balances | $0.00
+(e) Unreimbursed Investor Charge-offs and Reallocated Principal Collections | $0.00
+(f) Collateral Amount - End of Current Monthly Period | $479,454,000.00
+(g) Excess Collateral Amount - End of Current Monthly Period | $80,309,000.00
+(h) Required Excess Collateral Amount | $80,309,000.00
+(i) Beginning Class A Note Principal Balance | $350,000,000.00
+(j) Beginning Class M Note Principal Balance | $31,165,000.00
+(k) Beginning Class B Note Principal Balance | $17,980,000.00
+(l) Beginning Class C Note Principal Balance, if applicable | $0.00
+(m) Total Beginning Note Principal Balance | $399,145,000.00
+(n) Ending Class A Note Principal Balance | $350,000,000.00
+(o) Ending Class M Note Principal Balance | $31,165,000.00
+@@@
+(s) Allocation Percentage- Finance Charges Collections and Default Amounts | 8.58 | %
+(t) Allocation Percentage- Principal Collections | 8.58 | %
+III. RECEIVABLES IN THE TRUST
+(a) Beginning of the Month Principal Receivables | $5,587,441,490.73
+(b) Collection of Principal Receivables | $691,746,952.36
+(c) Defaulted Receivables (principal charge-offs): | $46,605,703.98
+(d) Dilution (Principal net of Debit Adjustments): | $65,833,893.34
+(e) Sales (principal receivables generated): | $730,091,734.62
+(f) Net (Removal)/Addition of Principal Receivables: | $(92,481,744.63)
+(g) End of Month Principal Receivables (a - b - c - d + e + f) | $5,420,864,931.04
+(h) Recoveries of previously Charged-off Receivables: | $10,058,146.45
+(i) Beginning of the Month Finance Charge Receivables | $340,163,156.62
+(j) End of the Month Finance Charge Receivables | $334,840,090.68
+MONTHLY NOTEHOLDER'S STATEMENT
+WORLD FINANCIAL NETWORK CREDIT CARD
+MASTER NOTE TRUST SERIES 2023-A
+IV.RECEIVABLES PERFORMANCE SUMMARY
+COLLECTIONS:
+(a) Collections of Principal Receivables | $691,746,952.36
+(b) Collections of Finance Charge Receivables | $160,790,737.41
+(c) Total Collections (a+b). | $852,537,689.77
+(d) Monthly Payment Rate (% of Beginning Principal Receivables) | 15.26 | %
+DELINQUENCIES AND LOSSES: | PRINCIPAL | % OF PRINCIPAL
+End of the month delinquencies: | RECEIVABLES | RECEIVABLES | ACCOUNTS | % OF
+(e) 1-30 days delinquent (CA1) | $199,300,374.31 | 3.68% | 269,264 | 0.84%
+(f) 31-60 days delinquent (CA2) | $76,198,324.76 | 1.41% | 91,100 | 0.28%
+(g) 61-90 days delinquent (CA3) | $63,016,628.78 | 1.16% | 68,301 | 0.21%
+(h) 91-120 days delinquent (CA4) | $58,474,892.38 | 1.08% | 60,679 | 0.19%
+(i) 121-150 days delinquent (CA5) | $48,742,767.48 | 0.90% | 51,755 | 0.16%
+(j) 151+ days delinquent (CA6) | $44,459,481.63 | 0.82% | 47,979 | 0.15%
+(k) Total delinquencies (e +f + g + h + i + j) | $490,192,469.34 | 9.04% | 589,078 | 1.83%
+(l) Total 60+ days delinquent | $214,693,770.27 | 3.96%
+(m) Lowest Delinquency Trigger (all series) | 9.50%
+(n) Investor Requests for Communications | None
+CHARGE-OFFS:
+(o) Number of Charged-Off Accounts | 50,278
+(p) Gross Charge-Offs (principal charge-offs): | $46,605,703.98
+(q) Number of Charged-Off Accounts with Recoveries | 49,228
+(r) Recoveries (includes principal, finance charges and fees) | $10,058,146.45
+(s) Gross Principal Charge-Off Rate
+(% of Total Principal Receivables - End of Monthly Period) - annualized
+(i) Current | 10.32 | %
+(ii) Prior Monthly Period | 10.42 | %
+(iii) Two Months Prior Monthly Period | 9.91 | %
+(iv) Three Months Prior Monthly Period | 9.63 | %
+(v) Three -Month Average | 10.22 | %
+(vi) Four-Month Average | 10.07 | %
+(t) Net Principal Charge-Offs (Gross Charge-Offs - recoveries) | $36,547,557.53
+(u) Net Principal Charge-Off Rate
+(% of Total Principal Receivables - End of Monthly Period) - annualized
+(i) Current | 8.09 | %
+(ii) Prior Monthly Period | 8.14 | %
+(iii) Two Months Prior Monthly Period | 7.70 | %
+(iv) Three Months Prior Monthly Period | 7.59 | %
+(v) Three -Month Average | 7.98 | %
+(vi) Four-Month Average | 7.88 | %
+(v) Average Net Charge Off (net principal charge-offs/number of charged-off accounts) | $726.91
+MONTHLY NOTEHOLDER'S STATEMENT
+WORLD FINANCIAL NETWORK CREDIT CARD
+MASTER NOTE TRUST SERIES 2023-A
+@@@
+Gross Portfolio Yield
+(Finance charge collections allocable to each series divided by the collateral amount)
+(e) Gross Portfolio Yield (current month) | 34.62 | %
+(f) Gross Portfolio Yield (prior month) | 35.77 | %
