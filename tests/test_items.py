@@ -1,6 +1,6 @@
 import pytest
 
-from commrisk.extractors.base import glue_markers, item_fields
+from commrisk.extractors.base import first_line_value_cells, glue_markers, item_fields, split_inline_items
 
 
 def test_item_parser_ignores_label_digits_and_page_numbers():
@@ -15,3 +15,24 @@ def test_item_parser_ignores_label_digits_and_page_numbers():
 def test_glue_markers_merges_bare_markers_only():
     assert glue_markers(["1)", "Beginning of the Month", "$", "5.00", "12", "A)", "CAPITAL ONE"]) == [
         "1) Beginning of the Month", "$", "5.00", "12", "A) CAPITAL ONE"]
+
+
+def test_first_line_value_cells():
+    assert first_line_value_cells("(a) Beginning of the Month Principal Receivables | $5,587,441,490.73", r"\([a-z]{1,2}\)") == ["$5,587,441,490.73"]
+    assert first_line_value_cells("(a) Beginning of the Month Principal Receivables $6,018,252,145.24", r"\([a-z]{1,2}\)") == ["$6,018,252,145.24"]
+    # a bare label whose text has digits must not be read as a value
+    assert first_line_value_cells("(e) 1-30 days delinquent (CA1)", r"\([a-z]{1,2}\)") == []
+
+
+def test_split_inline_items_splits_only_lines_with_several_inline_markers():
+    flat = "III. RECEIVABLES (a) Beginning $1.00 (b) Collections $2.00 (c) Defaults $3.00"
+    assert split_inline_items([flat]) == ["III. RECEIVABLES", "(a) Beginning $1.00", "(b) Collections $2.00", "(c) Defaults $3.00"]
+    normal = "(a) One label | $1.00"
+    assert split_inline_items([normal, "(i) Current"]) == [normal, "(i) Current"]  # unchanged when < 3 markers
+
+
+def test_item_fields_accepts_lettered_markers_and_inline_values():
+    lines = ["(a) Beginning of the Month Principal Receivables $6,018,252,145.24", "(b) Collection of Principal Receivables $783,750,084.36"]
+    got = item_fields(lines, r"Beginning of the Month Principal", marker=r"\([a-z]{1,2}\)")
+    assert got["amount"] == 6_018_252_145.24
+    assert item_fields(["(i) Current 10.32 %"], r"Current", marker=r"\([a-z]{1,2}\)")["pct"] == 10.32

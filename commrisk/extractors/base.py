@@ -103,8 +103,8 @@ def find_line(lines: list[str], pattern: str, start: int = 0) -> int | None:
 
 
 # --- numbered-item reports (e.g. COMET): '12) Label ... | $ | 1,234.56 | 2.02%' in one row or wrapped lines ---
-_ITEM_START = re.compile(r"^(\d+\)|[A-Z]\)|\([a-z]\)|MONTHLY PERIOD)")
-_BARE_MARKER = re.compile(r"^(\d+\)|[A-Z]\)|\([a-z]\))$")
+_ITEM_START = re.compile(r"^(\d+\)|[A-Z]\)|\([a-z]{1,2}\)|MONTHLY PERIOD)")
+_BARE_MARKER = re.compile(r"^(\d+\)|[A-Z]\)|\([a-z]{1,2}\))$")
 
 
 def glue_markers(lines: list[str]) -> list[str]:
@@ -120,8 +120,23 @@ def glue_markers(lines: list[str]) -> list[str]:
     return out
 
 
-def item_fields(lines: list[str], label: str, start: int = 0, max_lines: int = 14) -> dict | None:
-    """Parse one numbered item whose label matches `label` (call glue_markers on the lines first).
+def first_line_value_cells(line: str, marker: str) -> list[str]:
+    """Value cells on an item's first line, after the marker and label cell. In a one-line inline item
+    ('(a) Label $1.00') there is no separator, so the value is whatever follows the label's last letter, but
+    only when it holds a '$' or '%' (so digits inside a bare label such as '1-30 days (CA1)' are never read)."""
+    body = re.sub(rf"^{marker}\s*\|?\s*", "", line)
+    cells = [c.strip() for c in body.split(" | ")]
+    if len(cells) > 1:
+        return cells[1:]
+    last_alpha = max((m.end() for m in re.finditer(r"[A-Za-z]", body)), default=0)
+    rem = body[last_alpha:].strip()
+    return [rem] if re.search(r"[$%]", rem) else []
+
+
+def item_fields(lines: list[str], label: str, start: int = 0, max_lines: int = 14,
+                marker: str = r"\d+\)") -> dict | None:
+    r"""Parse one item whose label matches `label` (call glue_markers on the lines first).
+    `marker` is the item-marker pattern: r'\d+\)' for '12)' items (default), r'\([a-z]{1,2}\)' for '(a)' items.
 
     Returns {'count': int|None, 'amount': float|None, 'pct': float|None}. The item runs from its label line
     to the next numbered item, section heading or footnote, and is read as one string, so a layout that wraps
@@ -130,7 +145,7 @@ def item_fields(lines: list[str], label: str, start: int = 0, max_lines: int = 1
     Only letter-free cells are read, so label text (and any digits in it) never leaks into values, and a stray
     page number after the amount is ignored.
     """
-    rx = re.compile(rf"^\d+\)\s*\|?\s*{label}", re.I)
+    rx = re.compile(rf"^{marker}\s*\|?\s*{label}", re.I)
     # a label can wrap mid-phrase ('4) 90' / '- 119 Days Delinquent'), so also try the line joined with the next
     i = next((k for k in range(start, len(lines))
               if rx.search(lines[k]) or rx.search(lines[k] + " " + (lines[k + 1] if k + 1 < len(lines) else ""))), None)
@@ -139,8 +154,7 @@ def item_fields(lines: list[str], label: str, start: int = 0, max_lines: int = 1
     end = i + 1
     while end < len(lines) and end - i < max_lines and not _ITEM_START.search(lines[end]):
         end += 1
-    first = re.sub(r"^\d+\)\s*\|?\s*", "", lines[i])
-    first_cells = [c.strip() for c in first.split(" | ")][1:]  # drop the label cell itself
+    first_cells = first_line_value_cells(lines[i], marker)
     cells = first_cells + [c.strip() for c in " | ".join(lines[i + 1:end]).split(" | ")]
     # Only cells with no letters are values: label cells (which may hold digits, e.g. '30 - 59 Days') are dropped.
     toks = re.findall(r"\$|%|[\d,]*\d(?:\.\d+)?", " ".join(c for c in cells if c and not re.search(r"[A-Za-z]", c)))
@@ -159,4 +173,17 @@ def item_fields(lines: list[str], label: str, start: int = 0, max_lines: int = 1
                 out["amount"] = float(t.replace(",", ""))
         elif out["count"] is None and "." not in t:
             out["count"] = int(t.replace(",", ""))
+    return out
+
+
+def split_inline_items(lines: list[str], marker: str = r"\([a-z]{1,2}\)", min_markers: int = 3) -> list[str]:
+    """Some statements (e.g. WFN 2023-06) collapse a whole section into one long line of inline items:
+    '(a) Label $1.00 (b) Label $2.00 ...'. Split such lines before each '(x) ' marker so every item starts a line."""
+    rx_marker = re.compile(rf"\s+(?={marker}\s)")
+    out: list[str] = []
+    for line in lines:
+        if len(re.findall(rf"(?:^|\s){marker}\s", line)) >= min_markers:
+            out.extend(part.strip() for part in rx_marker.split(line) if part.strip())
+        else:
+            out.append(line)
     return out
