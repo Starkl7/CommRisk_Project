@@ -100,3 +100,63 @@ def find_line(lines: list[str], pattern: str, start: int = 0) -> int | None:
         if rx.search(lines[i]):
             return i
     return None
+
+
+# --- numbered-item reports (e.g. COMET): '12) Label ... | $ | 1,234.56 | 2.02%' in one row or wrapped lines ---
+_ITEM_START = re.compile(r"^(\d+\)|[A-Z]\)|\([a-z]\)|MONTHLY PERIOD)")
+_BARE_MARKER = re.compile(r"^(\d+\)|[A-Z]\)|\([a-z]\))$")
+
+
+def glue_markers(lines: list[str]) -> list[str]:
+    """Merge a bare item marker line ('12)', 'A)') with the line after it, so every item starts '12) Label'."""
+    out, i = [], 0
+    while i < len(lines):
+        if _BARE_MARKER.match(lines[i]) and i + 1 < len(lines):
+            out.append(f"{lines[i]} {lines[i + 1]}")
+            i += 2
+        else:
+            out.append(lines[i])
+            i += 1
+    return out
+
+
+def item_fields(lines: list[str], label: str, start: int = 0, max_lines: int = 14) -> dict | None:
+    """Parse one numbered item whose label matches `label` (call glue_markers on the lines first).
+
+    Returns {'count': int|None, 'amount': float|None, 'pct': float|None}. The item runs from its label line
+    to the next numbered item, section heading or footnote, and is read as one string, so a layout that wraps
+    values onto separate lines parses identically to a one-row layout. The amount is the number that follows
+    a '$'; the percentage is a number followed by '%'; a count is a whole number before the first '$'.
+    Only letter-free cells are read, so label text (and any digits in it) never leaks into values, and a stray
+    page number after the amount is ignored.
+    """
+    rx = re.compile(rf"^\d+\)\s*\|?\s*{label}", re.I)
+    # a label can wrap mid-phrase ('4) 90' / '- 119 Days Delinquent'), so also try the line joined with the next
+    i = next((k for k in range(start, len(lines))
+              if rx.search(lines[k]) or rx.search(lines[k] + " " + (lines[k + 1] if k + 1 < len(lines) else ""))), None)
+    if i is None:
+        return None
+    end = i + 1
+    while end < len(lines) and end - i < max_lines and not _ITEM_START.search(lines[end]):
+        end += 1
+    first = re.sub(r"^\d+\)\s*\|?\s*", "", lines[i])
+    first_cells = [c.strip() for c in first.split(" | ")][1:]  # drop the label cell itself
+    cells = first_cells + [c.strip() for c in " | ".join(lines[i + 1:end]).split(" | ")]
+    # Only cells with no letters are values: label cells (which may hold digits, e.g. '30 - 59 Days') are dropped.
+    toks = re.findall(r"\$|%|[\d,]*\d(?:\.\d+)?", " ".join(c for c in cells if c and not re.search(r"[A-Za-z]", c)))
+    out = {"count": None, "amount": None, "pct": None}
+    seen_dollar = False
+    for k, t in enumerate(toks):
+        if t == "$":
+            seen_dollar = True
+        elif t == "%":
+            continue
+        elif k + 1 < len(toks) and toks[k + 1] == "%":
+            if out["pct"] is None:
+                out["pct"] = float(t.replace(",", ""))
+        elif seen_dollar:
+            if out["amount"] is None:
+                out["amount"] = float(t.replace(",", ""))
+        elif out["count"] is None and "." not in t:
+            out["count"] = int(t.replace(",", ""))
+    return out
