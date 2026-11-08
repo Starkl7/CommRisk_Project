@@ -1,0 +1,531 @@
+Director, Controllership
+A. Trust Activity
+Trust Totals
+Record Date
+May 31, 2026
+Number of days in Monthly Period
+31
+Beginning Number of Accounts
+12,331,358
+Beginning Principal
+Receivable Balance, including any Additions, Removals, or Adjustments of Principal Receivables during the Monthly Period
+25,021,693,115.26
+a. Addition of Principal Receivables
+0.00
+b. Removal of Principal Receivables
+0.00
+c. Adjustments to Principal Receivables
+0.00
+Special Funding Account Balance
+0.00
+Beginning Total Principal Balance
+25,021,693,115.26
+Finance Charge Collections (excluding Recoveries)
+692,159,786.95
+Collections of Discount Option Receivables
+0.00
+Recoveries
+15,498,862.47
+Total Collections of Finance Charge Receivables
+707,658,649.42
+Total Collections of Principal Receivables
+13,058,819,891.90
+Monthly Payment Rate
+50.5064 | %
+Defaulted Amount
+42,247,356.79
+Annualized Default Rate
+1.9555 | %
+Annualized Default Rate, Net of Recoveries
+1.2381 | %
+Trust Portfolio Yield
+31.3116 | %
+New Principal Receivables
+13,517,248,528.17
+Ending Number of Accounts
+12,324,626
+Ending Principal Receivables Balance
+25,437,874,394.74
+Ending Required Minimum Principal Balance
+14,430,971,230.00
+Ending Transferor Amount
+11,950,985,394.74
+Ending Special Funding Account Balance
+0.00
+Ending Total Principal Balance
+25,437,874,394.74
+Ending Total Receivables
+26,691,654,047.22
+B. Series
+Allocations
+Principal
+Series
+Series
+Series
+Series
+Adjusted
+Funding
+Required
+Series
+Allocable
+Series
+Allocable
+Allocable
+Invested
+Invested
+Account
+Transferor
+Allocation
+Finance
+Charge
+Allocable
+Principal
+Defaulted
+Amount
+Amount
+Balance
+Amount
+Percentage
+Collections
+Recoveries
+Collections
+Amount
+Group
+1
+2023-2
+571,430,000.00
+571,430,000.00
+0.00
+40,000,100.00
+4.24 | %
+29,982,999.20
+656,675.90
+553,293,013.00
+1,789,990.79
+2023-3
+971,433,000.00
+971,433,000.00
+0.00
+68,000,310.00
+7.20 | %
+50,971,203.57
+1,116,351.33
+940,600,058.62
+3,042,990.61
+2023-4
+971,433,000.00
+971,433,000.00
+0.00
+68,000,310.00
+7.20 | %
+50,971,203.57
+1,116,351.33
+940,600,058.62
+3,042,990.61
+2024-1
+1,142,859,000.00
+1,142,859,000.00
+0.00
+80,000,130.00
+8.47 | %
+59,965,945.92
+1,313,350.65
+1,106,585,057.74
+3,579,978.45
+2024-2
+1,142,859,000.00
+1,142,859,000.00
+0.00
+80,000,130.00
+8.47 | %
+59,965,945.92
+1,313,350.65
+1,106,585,057.74
+3,579,978.45
+2024-3
+1,371,433,000.00
+1,371,433,000.00
+0.00
+96,000,310.00
+10.17 | %
+71,959,250.54
+1,576,023.31
+1,327,904,199.46
+4,295,981.03
+2025-1
+1,600,000,000.00
+1,600,000,000.00
+0.00
+112,000,000.00
+11.86 | %
+83,952,187.87
+1,838,687.93
+1,549,216,563.36
+5,011,961.68
+2025-2
+1,714,287,000.00
+1,714,287,000.00
+0.00
+120,000,090.00
+12.71 | %
+89,948,840.18
+1,970,024.25
+1,659,876,134.22
+5,369,962.97
+2025-3
+1,142,859,000.00
+1,142,859,000.00
+0.00
+80,000,130.00
+8.47 | %
+59,965,945.92
+1,313,350.65
+1,106,585,057.74
+3,579,978.45
+2025-4
+1,714,287,000.00
+1,714,287,000.00
+0.00
+120,000,090.00
+12.71 | %
+89,948,840.18
+1,970,024.25
+1,659,876,134.22
+5,369,962.97
+2025-5
+1,142,859,000.00
+1,142,859,000.00
+0.00
+80,000,130.00
+8.47 | %
+59,965,945.92
+1,313,350.65
+1,106,585,057.74
+3,579,978.45
+Total
+13,485,739,000.00
+13,485,739,000.00
+0.00
+944,001,730.00
+99.99 | %
+707,598,308.79
+15,497,540.90
+13,057,706,392.46
+42,243,754.46
+Group
+2
+2012-A
+1,150,000.00
+1,150,000.00
+0.00
+80,500.00
+0.01 | %
+60,340.64
+1,321.56
+1,113,499.40
+3,602.35
+Total
+1,150,000.00
+1,150,000.00
+0.00
+80,500.00
+0.01 | %
+60,340.64
+1,321.56
+1,113,499.40
+3,602.35
+Trust
+13,486,889,000.00
+13,486,889,000.00
+0.00
+944,082,230.00
+100.00 | %
+707,658,649.43
+15,498,862.46
+13,058,819,891.86
+42,247,356.81
+C. Group
+Allocations
+Reallocated
+Investor
+Investor
+Investment
+Finance
+Investor
+Investor
+Investor
+Investor
+Finance
+Funding
+Charge
+Monthly
+Default
+Monthly
+Additional
+Charge
+Account
+Invested
+Amount
+Collections
+Interest
+Amount
+Fees
+Amounts
+Total
+Collections
+Proceeds
+Available
+Excess
+Group
+1
+2023-2
+571,430,000.00
+16,161,071.92
+2,374,769.40
+964,819.09
+952,383.33
+0.00
+4,291,971.82
+16,209,785.74
+0.00
+11,917,813.92
+2023-3
+971,433,000.00
+27,473,878.83
+4,367,303.81
+1,640,195.83
+1,619,055.01
+0.00
+7,626,554.65
+27,886,880.03
+0.00
+20,260,325.38
+2023-4
+971,433,000.00
+27,473,878.83
+4,319,157.68
+1,640,195.83
+1,619,055.01
+0.00
+7,578,408.52
+27,838,733.90
+0.00
+20,260,325.38
+2024-1
+1,142,859,000.00
+32,322,115.56
+5,148,521.77
+1,929,636.49
+1,904,765.00
+0.00
+8,982,923.26
+32,818,530.25
+0.00
+23,835,606.99
+2024-2
+1,142,859,000.00
+32,322,115.56
+5,167,212.36
+1,929,636.49
+1,904,765.00
+0.00
+9,001,613.85
+32,837,220.84
+0.00
+23,835,606.99
+2024-3
+1,371,433,000.00
+38,786,600.89
+5,522,736.71
+2,315,567.50
+2,285,721.67
+0.00
+10,124,025.88
+38,726,800.15
+0.00
+28,602,774.27
+2025-1
+1,600,000,000.00
+45,250,888.26
+6,269,750.00
+2,701,486.69
+2,666,666.66
+0.00
+11,637,903.35
+45,007,698.91
+0.00
+33,369,795.56
+2025-2
+1,714,287,000.00
+48,483,130.92
+6,369,149.11
+2,894,452.19
+2,857,145.00
+0.00
+12,120,746.30
+47,874,125.50
+0.00
+35,753,379.20
+2025-3
+1,142,859,000.00
+32,322,115.56
+4,473,758.88
+1,929,636.49
+1,904,765.00
+0.00
+8,308,160.37
+32,143,767.36
+0.00
+23,835,606.99
+2025-4
+1,714,287,000.00
+48,483,130.92
+6,406,506.32
+2,894,452.19
+2,857,145.00
+0.00
+12,158,103.51
+47,911,482.71
+0.00
+35,753,379.20
+2025-5
+1,142,859,000.00
+32,322,115.56
+4,476,008.92
+1,929,636.49
+1,904,765.00
+0.00
+8,310,410.41
+32,146,017.40
+0.00
+23,835,606.99
+Total
+13,485,739,000.00
+381,401,042.81
+54,894,874.96
+22,769,715.28
+22,476,231.68
+0.00
+100,140,821.92
+381,401,042.79
+0.00
+281,260,220.87
+Group
+2
+2012-A
+1,150,000.00
+32,524.08
+4,224.04
+1,941.69
+1,916.67
+0.00
+8,082.40
+32,524.08
+0.00
+24,441.68
+Total
+1,150,000.00
+32,524.08
+4,224.04
+1,941.69
+1,916.67
+0.00
+8,082.40
+32,524.08
+0.00
+24,441.68
+Trust
+Total
+13,486,889,000.00
+381,433,566.89
+54,899,099.00
+22,771,656.97
+22,478,148.35
+0.00
+100,148,904.32
+381,433,566.87
+0.00
+281,284,662.55
+Group
+Investor Finance
+Group
+Reallocable Investor
+Charge
+Collections
+Group
+Expenses
+Finance
+Charge Collections
+Group
+1
+381,401,042.81
+100,140,821.92
+281,260,220.89
+Group
+2
+32,524.08
+8,082.40
+24,441.68
+D.
+Trust Performance
+Delinquencies: (a)
+Percentage of Ending Total
+Percentage of Total
+Dollar Amount
+Receivables
+Number of Accounts
+Number of Accounts
+31-60 Days Delinquent
+54,367,333
+0.20 | %
+6,823
+0.06 | %
+61-90 Days Delinquent
+40,217,478
+0.15 | %
+4,324
+0.04 | %
+91-120 Days Delinquent
+34,134,548
+0.13 | %
+3,531
+0.03 | %
+120+ Days Delinquent
+49,907,323
+0.19 | %
+5,103
+0.04 | %
+Total 30+ Days Delinquent
+178,626,681
+0.67 | %
+19,781
+0.16 | %
+Loss Experience:
+Ending Principal Receivables Balance
+25,437,874,394.74
+Defaulted Amount
+42,247,356.79
+Recoveries
+15,498,862.47
+Net Default Amount
+26,748,494.32
+Annualized Default Rate
+1.96 | %
+Annualized Recovery Rate
+0.72 | %
+Annualized Default Rate, Net of Recoveries
+1.24 | %
+Number of Accounts Experiencing a Loss
+6,987
+Number of Accounts Experiencing a Recovery
+29,567
+Average Net
+Default Amount per Account Experiencing a Loss
+3,828.32
+E. Repurchases and Replacements
+Information required by Rule 15Ga-1(a) concerning the Trust:
+No activity to report for reporting period.
+Most recent Form ABS-15G:
+Form ABS-15G filed on Feb 11, 2026 under CIK number 0001283434
+F. Asset Review
+Information required by Item 1121(d)(1) of Regulation AB concerning

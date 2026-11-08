@@ -1,0 +1,577 @@
+Operations
+A. Trust Activity
+Trust Totals
+Record Date
+December 31, 2015
+Number of days in Monthly Period
+31
+Beginning Number of Accounts
+19,799,799
+Beginning Principal Receivable Balance, including any
+Additions, Removals, or Adjustments of Principal
+Receivables during the Monthly Period
+26,816,505,391.08
+a. Addition of Principal Receivables
+0.00
+b. Removal of Principal Receivables
+0.00
+c. Adjustments to Principal Receivables
+0.00
+Special Funding Account Balance
+0.00
+Beginning Total Principal Balance
+26,816,505,391.08
+Finance Charge Collections (excluding Recoveries)
+453,288,248.04
+Collections of Discount Option Receivables
+0.00
+Recoveries
+17,812,939.47
+Total Collections of Finance Charge Receivables
+471,101,187.51
+Total Collections of Principal Receivables
+9,809,402,437.24
+Monthly Payment Rate
+35.3997
+%
+Defaulted Amount
+42,847,995.63
+Annualized Default Rate
+1.8136
+%
+Annualized Default Rate, Net of Recoveries
+1.0596
+%
+Trust Portfolio Yield
+18.8031
+%
+New Principal Receivables
+10,853,669,968.43
+Ending Number of Accounts
+19,038,189
+Ending Principal Receivables Balance
+27,817,924,926.64
+Ending Required Minimum Principal Balance
+14,021,886,690.00
+Ending Transferor Amount
+14,713,357,926.64
+Ending Special Funding Account Balance
+0.00
+Ending Total Principal Balance
+27,817,924,926.64
+Ending Total Accounts Receivable
+28,486,022,445.85
+B. Series Allocations
+Invested
+Amount
+Adjusted
+Invested
+Amount
+Principal
+Funding
+Account
+Balance
+Series
+Required
+Transferor
+Amount
+Series
+Allocation
+Percentage
+Series
+Allocable
+Finance Charge
+Collections
+Series
+Allocable
+Recoveries
+Series
+Allocable
+Principal
+Collections
+Series
+Allocable
+Defaulted
+Amount
+Group 1
+2013-3
+578,035,000
+578,035,000.00
+0.00
+40,462,450.00
+4.41
+%
+20,780,005.54
+785,718.63
+432,687,164.54
+1,890,000.73
+2014-2
+1,156,070,000
+1,156,070,000.00
+0.00
+80,924,900.00
+8.82
+%
+41,560,011.09
+1,571,437.27
+865,374,329.09
+3,780,001.45
+2014-3
+1,734,105,000
+1,734,105,000.00
+0.00
+121,387,350.00
+13.23
+%
+62,340,016.63
+2,357,155.90
+1,298,061,493.63
+5,670,002.18
+2014-4
+1,156,070,000
+1,156,070,000.00
+0.00
+80,924,900.00
+8.82
+%
+41,560,011.09
+1,571,437.27
+865,374,329.09
+3,780,001.45
+Total
+4,624,280,000.00
+4,624,280,000.00
+0.00
+323,699,600.00
+35.29
+%
+166,240,044.35
+6,285,749.07
+3,461,497,316.35
+15,120,005.81
+Group 2
+2008-2
+1,363,638,000
+1,363,638,000.00
+0.00
+95,454,660.00
+10.41
+%
+49,021,954.04
+1,853,582.89
+1,020,749,019.84
+4,458,686.43
+2012-1
+606,062,000
+606,062,000.00
+0.00
+42,424,340.00
+4.62
+%
+21,787,559.09
+823,815.52
+453,666,730.07
+1,981,640.59
+2012-A
+119,050,000
+119,050,000.00
+0.00
+8,333,500.00
+0.91
+%
+4,279,774.86
+161,823.77
+89,114,684.99
+389,257.72
+2012-4
+1,181,820,000
+1,181,820,000.00
+0.00
+82,727,400.00
+9.02
+%
+42,485,707.88
+1,606,439.05
+884,649,449.95
+3,864,196.21
+2013-1
+1,190,477,000
+1,190,477,000.00
+0.00
+83,333,390.00
+9.08
+%
+42,796,921.75
+1,618,206.44
+891,129,633.30
+3,892,502.00
+2013-2
+714,286,000
+714,286,000.00
+0.00
+50,000,020.00
+5.45
+%
+25,678,145.86
+970,923.59
+534,677,630.27
+2,335,500.55
+2014-1
+1,488,096,000
+1,488,096,000.00
+0.00
+104,166,720.00
+11.36
+%
+53,496,143.19
+2,022,757.71
+1,113,911,854.49
+4,865,626.69
+2014-5
+583,092,000
+583,092,000.00
+0.00
+40,816,440.00
+4.45
+%
+20,961,801.61
+792,592.57
+436,472,573.72
+1,906,535.60
+2015-1
+1,142,858,000
+1,142,858,000.00
+0.00
+80,000,060.00
+8.72
+%
+41,085,047.75
+1,553,478.29
+855,484,507.85
+3,736,802.18
+2009-D-II
+90,908,000
+90,908,000.00
+0.00
+6,363,560.00
+0.69
+%
+3,268,087.13
+123,570.56
+68,049,036.40
+297,241.84
+Total
+8,480,287,000.00
+8,480,287,000.00
+0.00
+593,620,090.00
+64.71
+%
+304,861,143.16
+11,527,190.39
+6,347,905,120.88
+27,727,989.81
+Trust
+13,104,567,000.00
+13,104,567,000.00
+0.00
+917,319,690.00
+100.00
+%
+471,101,187.51
+17,812,939.46
+9,809,402,437.23
+42,847,995.62
+C. Group Allocations (1)
+Invested Amount
+Investor
+Finance
+Charge
+Collections
+Investor
+Monthly
+Interest
+Investor
+Default
+Amount
+Investor
+Monthly
+Fees
+Investor
+Additional
+Amounts
+Total
+Reallocated
+Investor
+Finance
+Charge
+Collections
+Investment
+Funding
+Account
+Proceeds
+Available
+Excess
+Group 1
+2013-3
+578,035,000.00
+10,154,677.91
+473,313.87
+923,596.90
+963,391.67
+0.00
+2,360,302.44
+9,985,817.58
+0.00
+7,625,515.14
+2014-2
+1,156,070,000.00
+20,309,355.82
+1,189,788.78
+1,847,193.79
+1,926,783.34
+0.00
+4,963,765.91
+20,214,796.20
+0.00
+15,251,030.29
+2014-3
+1,734,105,000.00
+30,464,033.73
+2,117,594.54
+2,770,790.69
+2,890,175.00
+0.00
+7,778,560.23
+30,655,105.66
+0.00
+22,876,545.43
+2014-4
+1,156,070,000.00
+20,309,355.82
+1,356,696.42
+1,847,193.79
+1,926,783.34
+0.00
+5,130,673.55
+20,381,703.84
+0.00
+15,251,030.29
+Total
+4,624,280,000.00
+81,237,423.28
+5,137,393.61
+7,388,775.17
+7,707,133.35
+0.00
+20,233,302.13
+81,237,423.28
+0.00
+61,004,121.15
+Group 2
+2008-2
+1,363,638,000.00
+23,955,823.92
+2,313,909.85
+2,178,850.46
+2,272,730.00
+0.00
+6,765,490.31
+25,222,637.43
+0.00
+18,457,147.12
+2012-1
+606,062,000.00
+10,647,044.56
+344,170.89
+968,379.05
+1,010,103.33
+0.00
+2,322,653.27
+10,525,838.79
+0.00
+8,203,185.52
+2012-4
+1,181,820,000.00
+20,761,721.09
+607,529.07
+1,888,337.70
+1,969,700.00
+0.00
+4,465,566.77
+20,461,766.36
+0.00
+15,996,199.59
+2012-A
+119,050,000.00
+2,091,420.77
+70,232.13
+190,220.68
+198,416.67
+0.00
+458,869.48
+2,070,238.01
+0.00
+1,611,368.53
+2013-1
+1,190,477,000.00
+20,913,803.66
+779,126.71
+1,902,170.04
+1,984,128.34
+0.00
+4,665,425.09
+20,778,799.12
+0.00
+16,113,374.03
+2013-2
+714,286,000.00
+12,548,278.68
+471,473.15
+1,141,301.71
+1,190,476.67
+0.00
+2,803,251.53
+12,471,273.24
+0.00
+9,668,021.71
+2014-1
+1,488,096,000.00
+26,142,250.17
+896,062.30
+2,377,712.16
+2,480,160.00
+0.00
+5,753,934.46
+25,895,648.61
+0.00
+20,141,714.15
+2014-5
+583,092,000.00
+10,243,517.18
+314,833.57
+931,677.08
+971,820.00
+0.00
+2,218,330.65
+10,110,612.05
+0.00
+7,892,281.40
+2015-1
+1,142,858,000.00
+20,077,252.91
+644,612.45
+1,826,083.37
+1,904,763.34
+0.00
+4,375,459.16
+19,844,299.31
+0.00
+15,468,840.15
+Total
+8,389,379,000.00
+147,381,112.94
+6,441,950.12
+13,404,732.25
+13,982,298.35
+0.00
+33,828,980.72
+147,381,112.92
+0.00
+113,552,132.20
+Trust Total
+13,013,659,000.00
+228,618,536.22
+11,579,343.73
+20,793,507.42
+21,689,431.70
+0.00
+54,062,282.85
+228,618,536.20
+0.00
+174,556,253.35
+Group Investor Finance
+Charge Collections
+Group Expenses
+Group Reallocable Investor
+Finance Charge Collections
+Group 1
+81,237,423.28
+20,233,302.13
+61,004,121.15
+Group 2
+147,381,112.94
+33,828,980.72
+113,552,132.22
+(1)
+Series 2009-D-II does not share in group allocations with other series. Therefore, certain figures set forth in section “B. Series
+Allocations” above, which include Series 2009-D-II, will not equal the corresponding figures set forth in this section “C. Group Allocations.”
+D. Trust Performance
+Delinquencies:
+Dollar Amount
+Percentage of Ending Total
+Receivables
+Number of Accounts
+Percentage of Total
+Number of Accounts
+31-60 Days Delinquent
+72,263,191
+0.25
+%
+14,089
+0.07
+%
+61-90 Days Delinquent
+54,423,366
+0.19
+%
+8,017
+0.04
+%
+91-120 Days Delinquent
+48,479,979
+0.17
+%
+6,688
+0.04
+%
+120+ Days Delinquent
+70,571,039
+0.25
+%
+9,729
+0.05
+%
+Total 30+ Days Delinquent
+245,737,576
+0.86
+%
+38,523
+0.20
+%
+Loss Experience:
+Ending Principal Receivables Balance
+27,817,924,926.64
+Defaulted Amount
+42,847,995.63
+Recoveries
+17,812,939.47
+Net Default Amount
+25,035,056.16
+Annualized Default Rate
+1.8136
+%
+Annualized Recovery Rate
+0.7539
+%
+Annualized Default Rate, Net of Recoveries
+1.0596
+%
+Number of Accounts Experiencing a Loss
+9,651
+Number of Accounts Experiencing a Recovery
+55,374
+Average Net Default Amount per Account Experiencing a Loss
+2,594.04
+E. Repurchases and Replacements
+Information required by Rule 15Ga-1(a) concerning the Trust:

@@ -1,0 +1,540 @@
+Director, Controllership
+A. Trust Activity
+Trust Totals
+Record Date
+December 31, 2025
+Number of days in Monthly Period
+31
+Beginning Number of Accounts
+12,432,084
+Beginning Principal Receivable Balance, including any
+Additions, Removals, or Adjustments of Principal Receivables
+during the Monthly Period
+25,706,738,868.62
+a. Addition of Principal Receivables
+0.00
+b. Removal of Principal Receivables
+0.00
+c. Adjustments to Principal Receivables
+0.00
+Special Funding Account Balance
+0.00
+Beginning Total Principal Balance
+25,706,738,868.62
+Finance Charge Collections (excluding Recoveries)
+689,643,821.37
+Collections of Discount Option Receivables
+0.00
+Recoveries
+15,368,895.44
+Total Collections of Finance Charge Receivables
+705,012,716.81
+Total Collections of Principal Receivables
+13,583,701,691.23
+Monthly Payment Rate
+51.1365 | %
+Defaulted Amount
+41,705,806.60
+Annualized Default Rate
+1.8589 | %
+Annualized Default Rate, Net of Recoveries
+1.1739 | %
+Trust Portfolio Yield
+30.3808 | %
+New Principal Receivables
+14,334,819,573.40
+Ending Number of Accounts
+12,380,248
+Ending Principal Receivables Balance
+26,416,150,944.19
+Ending Required Minimum Principal Balance
+15,958,313,840.00
+Ending Transferor Amount
+11,501,838,944.19
+Ending Special Funding Account Balance
+0.00
+Ending Total Principal Balance
+26,416,150,944.19
+Ending Total Receivables
+27,718,924,877.54
+B. Series
+Allocations
+Principal
+Series
+Series
+Series
+Series
+Adjusted
+Funding
+Required
+Series
+Allocable
+Series
+Allocable
+Allocable
+Invested
+Invested
+Account
+Transferor
+Allocation
+Finance Charge
+Allocable
+Principal
+Defaulted
+Amount
+Amount
+Balance
+Amount
+Percentage
+Collections
+Recoveries
+Collections
+Amount
+Group 1
+2023-1
+1,428,573,000.00
+1,428,573,000.00
+0.00
+100,000,110.00
+9.58 | %
+67,529,908.98
+1,472,115.45
+1,301,119,989.72
+3,994,806.41
+2023-2
+571,430,000.00
+571,430,000.00
+0.00
+40,000,100.00
+3.83 | %
+27,012,001.41
+588,847.00
+520,448,724.52
+1,597,924.80
+2023-3
+971,433,000.00
+971,433,000.00
+0.00
+68,000,310.00
+6.51 | %
+45,920,496.94
+1,001,041.97
+884,764,653.24
+2,716,477.76
+2023-4
+971,433,000.00
+971,433,000.00
+0.00
+68,000,310.00
+6.51 | %
+45,920,496.94
+1,001,041.97
+884,764,653.24
+2,716,477.76
+2024-1
+1,142,859,000.00
+1,142,859,000.00
+0.00
+80,000,130.00
+7.66 | %
+54,023,955.55
+1,177,692.98
+1,040,896,538.25
+3,195,846.81
+2024-2
+1,142,859,000.00
+1,142,859,000.00
+0.00
+80,000,130.00
+7.66 | %
+54,023,955.55
+1,177,692.98
+1,040,896,538.25
+3,195,846.81
+2024-3
+1,371,433,000.00
+1,371,433,000.00
+0.00
+96,000,310.00
+9.20 | %
+64,828,850.65
+1,413,233.84
+1,249,077,849.62
+3,835,022.32
+2025-1
+1,600,000,000.00
+1,600,000,000.00
+0.00
+112,000,000.00
+10.73 | %
+75,633,414.86
+1,648,767.49
+1,457,252,785.51
+4,474,178.26
+2025-2
+1,714,287,000.00
+1,714,287,000.00
+0.00
+120,000,090.00
+11.49 | %
+81,035,862.42
+1,766,537.92
+1,561,343,441.20
+4,793,766.02
+2025-3
+1,142,859,000.00
+1,142,859,000.00
+0.00
+80,000,130.00
+7.66 | %
+54,023,955.55
+1,177,692.98
+1,040,896,538.25
+3,195,846.81
+2025-4
+1,714,287,000.00
+1,714,287,000.00
+0.00
+120,000,090.00
+11.49 | %
+81,035,862.42
+1,766,537.92
+1,561,343,441.20
+4,793,766.02
+2025-5
+1,142,859,000.00
+1,142,859,000.00
+0.00
+80,000,130.00
+7.66 | %
+54,023,955.55
+1,177,692.98
+1,040,896,538.25
+3,195,846.81
+Total
+14,914,312,000.00
+14,914,312,000.00
+0.00
+1,044,001,840.00
+100.00 | %
+705,012,716.82
+15,368,895.48
+13,583,701,691.25
+41,705,806.59
+Group 2
+2012-A
+0.00
+0.00
+0.00
+0.00
+0.00 | %
+0.00
+0.00
+0.00
+0.00
+Total
+0.00
+0.00
+0.00
+0.00
+0.00 | %
+0.00
+0.00
+0.00
+0.00
+Trust
+14,914,312,000.00
+14,914,312,000.00
+0.00
+1,044,001,840.00
+100.00 | %
+705,012,716.82
+15,368,895.48
+13,583,701,691.25
+41,705,806.59
+C. Group
+Allocations
+Invested
+Amount
+Investor
+Finance
+Charge
+Collections
+Investor
+Monthly
+Interest
+Investor
+Default
+Amount
+Investor
+Monthly
+Fees
+Investor
+Additional
+Amounts
+Total
+Reallocated
+Investor
+Finance
+Charge
+Collections
+Investment
+Funding
+Account
+Proceeds
+Available
+Excess
+Group 1
+2023-1
+1,428,573,000.00
+39,178,914.80
+5,998,996.12
+2,317,672.01
+2,380,955.00
+0.00
+10,697,623.13
+39,345,168.51
+0.00
+28,647,545.38
+2023-2
+571,430,000.00
+15,671,587.86
+2,374,769.40
+927,070.10
+952,383.33
+0.00
+4,254,222.83
+15,713,257.03
+0.00
+11,459,034.20
+2023-3
+971,433,000.00
+26,641,754.21
+4,367,303.81
+1,576,022.42
+1,619,055.01
+0.00
+7,562,381.24
+27,042,779.48
+0.00
+19,480,398.24
+2023-4
+971,433,000.00
+26,641,754.21
+4,319,157.68
+1,576,022.42
+1,619,055.01
+0.00
+7,514,235.11
+26,994,633.35
+0.00
+19,480,398.24
+2024-1
+1,142,859,000.00
+31,343,148.30
+5,148,521.77
+1,854,138.58
+1,904,765.00
+0.00
+8,907,425.35
+31,825,473.69
+0.00
+22,918,048.34
+2024-2
+1,142,859,000.00
+31,343,148.30
+5,167,212.36
+1,854,138.58
+1,904,765.00
+0.00
+8,926,115.94
+31,844,164.28
+0.00
+22,918,048.34
+2024-3
+1,371,433,000.00
+37,611,838.29
+5,522,736.71
+2,224,969.87
+2,285,721.67
+0.00
+10,033,428.25
+37,535,130.37
+0.00
+27,501,702.12
+2025-1
+1,600,000,000.00
+43,880,336.30
+6,269,750.00
+2,595,789.80
+2,666,666.66
+0.00
+11,532,206.46
+43,617,421.99
+0.00
+32,085,215.53
+2025-2
+1,714,287,000.00
+47,014,681.31
+6,369,149.11
+2,781,205.44
+2,857,145.00
+0.00
+12,007,499.55
+46,384,541.98
+0.00
+34,377,042.43
+2025-3
+1,142,859,000.00
+31,343,148.30
+4,473,758.88
+1,854,138.58
+1,904,765.00
+0.00
+8,232,662.46
+31,150,710.80
+0.00
+22,918,048.34
+2025-4
+1,714,287,000.00
+47,014,681.31
+6,406,506.32
+2,781,205.44
+2,857,145.00
+0.00
+12,044,856.76
+46,421,899.19
+0.00
+34,377,042.43
+2025-5
+1,142,859,000.00
+31,343,148.30
+4,476,008.92
+1,854,138.58
+1,904,765.00
+0.00
+8,234,912.50
+31,152,960.84
+0.00
+22,918,048.34
+Total
+14,914,312,000.00
+409,028,141.49
+60,893,871.08
+24,196,511.82
+24,857,186.68
+0.00
+109,947,569.58
+409,028,141.51
+0.00
+299,080,571.93
+Group 2
+2012-A
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+Total
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+Trust Total
+14,914,312,000.00
+409,028,141.49
+60,893,871.08
+24,196,511.82
+24,857,186.68
+0.00
+109,947,569.58
+409,028,141.51
+0.00
+299,080,571.93
+Group
+Investor Finance
+Group
+Reallocable Investor
+Charge
+Collections
+Group
+Expenses
+Finance
+Charge Collections
+Group 1
+409,028,141.49
+109,947,569.58
+299,080,571.91
+Group 2
+0.00
+0.00
+0.00
+D.
+Trust Performance
+Delinquencies:
+(a)
+Percentage of Ending Total
+Percentage of Total
+Dollar Amount
+Receivables
+Number of Accounts
+Number of Accounts
+31-60 Days Delinquent
+65,452,801
+0.24 | %
+8,126
+0.07 | %
+61-90 Days Delinquent
+46,713,832
+0.17 | %
+4,966
+0.04 | %
+91-120 Days Delinquent
+39,819,948
+0.14 | %
+4,027
+0.03 | %
+120+ Days Delinquent
+52,684,740
+0.19 | %
+5,399
+0.04 | %
+Total 30+ Days Delinquent
+204,671,321
+0.74 | %
+22,518
+0.18 | %
+Loss Experience:
+Ending Principal Receivables Balance
+26,416,150,944.19
+Defaulted Amount
+41,705,806.60
+Recoveries
+15,368,895.44
+Net Default Amount
+26,336,911.16
+Annualized Default Rate
+1.86 | %
+Annualized Recovery Rate
+0.69 | %
+Annualized Default Rate, Net of Recoveries
+1.17 | %
+Number of Accounts Experiencing a Loss
+7,074
+Number of Accounts Experiencing a Recovery
+30,043
+Average Net Default Amount per Account Experiencing a Loss
+3,723.06
+E. Repurchases and Replacements
+Information required by Rule 15Ga-1(a) concerning the Trust:
