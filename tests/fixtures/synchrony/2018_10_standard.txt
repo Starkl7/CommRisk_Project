@@ -1,0 +1,454 @@
+EX-99.1
+2
+tv506563_ex99-1.htm
+EXHIBIT 99.1
+Exhibit 99.1
+Monthly Noteholder’s Statement
+Synchrony Credit Card Master Note Trust
+Series 2012-2
+Class A 2.2200% Notes
+Class B 2.7600% Notes
+Class C 3.6500% Notes
+Pursuant to the Master Indenture, dated as of September 25,
+2003 (as amended and supplemented, the “Indenture”) between Synchrony Credit Card Master Note Trust (the “Issuer”)
+and Deutsche Bank Trust Company Americas, as indenture trustee (the “Indenture Trustee”), as supplemented by the
+Series 2012-2 Indenture Supplement (the “Indenture Supplement”), dated as of February 02, 2012, between the Issuer
+and the Indenture Trustee, the Issuer is required to prepare, or cause the Servicer to prepare, certain information each month
+regarding current distributions to the Series 2012-2 Noteholders and the performance of the Trust during the previous month. The
+information required to be prepared with respect to the Payment Date of November 15, 2018, and with respect to the performance
+of the Trust during the Monthly Period ended October 31, 2018 is set forth below. Capitalized terms used herein are defined in
+the Indenture and the Indenture Supplement. The Discount Percentage (as defined in the Transfer Agreement) remains at 0% for all
+the Receivables in the Trust until otherwise indicated. The undersigned, an Authorized Officer of the Servicer, does hereby certify
+as follows:
+Record Date:
+10/31/2018
+Monthly Period Beginning:
+10/01/2018
+Monthly Period Ending:
+10/31/2018
+Previous Payment Date:
+10/15/2018
+Payment Date:
+11/15/2018
+Interest Period Beginning:
+10/15/2018
+Interest Period Ending:
+11/14/2018
+Days in Interest Period:
+31
+Days in Monthly Period:
+31
+Loss Cycles in Period:
+29
+Is there a Reset Date?
+No
+I. Trust Receivables Information
+a.
+Number of Accounts Beginning*
+12,944,969
+b.
+Number of Accounts Ending*
+12,761,862
+c.
+Average Account Balance (q / b)
+795.19
+d.
+BOP Principal Receivables
+10,259,582,710.55
+e.
+BOP Finance Charge Receivables
+419,894,334.23
+f.
+BOP Total Receivables
+10,679,477,044.78
+g.
+Increase in Principal Receivables from Additional Accounts
+0.00
+h.
+Increase in Principal Activity on Existing Securitized Accounts
+1,418,743,650.38
+i.
+Increase in Finance Charge Receivables from Additional Accounts
+0.00
+j.
+Increase in Finance Charge Activity on Existing Securitized Accounts
+213,269,198.45
+k.
+Increase in Total Receivables
+1,632,012,848.83
+l.
+Decrease in Principal Receivables due to Account Removal
+0.00
+m.
+Decrease in Principal Activity on Existing Securitized Accounts
+1,530,265,330.69
+n.
+Decrease in Finance Charge Receivables due to Account Removal
+0.00
+o.
+Decrease in Finance Charge Activity on Existing Securitized Accounts
+206,707,518.67
+p.
+Decrease in Total Receivables
+1,736,972,849.36
+q.
+EOP Aggregate Principal Receivables
+10,148,061,030.24
+r.
+EOP Finance Charge Receivables
+426,456,014.01
+s.
+EOP Total Receivables
+10,574,517,044.25
+t.
+Excess Funding Account Balance
+0.00
+u.
+Required Principal Balance
+9,353,169,969.00
+v.
+Minimum Free Equity Amount (EOP Aggregate Principal Receivables * 5.5%)
+558,143,356.66
+w.
+Free Equity Amount (EOP Principal Receivables - EOP Collateral Amount)
+794,891,061.24
+x.
+Risk Retention - Dodd-Frank
+i. Required Seller’s Interest (as of EOP)
+431,257,881.85
+ii. Seller’s Interest (as of EOP)
+1,522,903,393.23
+II. Investor Information (Sum of all Series)
+a.
+Note Principal Balance
+i.
+Beginning of Interest Period
+8,625,157,637.00
+Page 1 of 9
+ii.
+Increase in Note Principal Balance due to New Issuance / Additional draws
+0.00
+iii.
+Decrease in Note Principal Balance due to Principal Paid and Notes Retired
+0.00
+iv.
+As of Payment Date
+8,625,157,637.00
+b.
+Excess Collateral Amount
+i.
+Beginning of Interest Period
+728,012,332.00
+ii.
+Change to Excess Collateral Amount in connection with the Supplemental Indenture
+0.00
+iii.
+Increase in Excess Collateral Amount due to New Issuance / Additional draws
+0.00
+iv.
+Reductions in Required Excess Collateral Amount
+0.00
+v.
+Increase in Unreimbursed Investor Charge-Off
+0.00
+vi.
+Decrease in Unreimbursed Investor Charge-Off
+0.00
+vii.
+Increase in Unreimbursed Reallocated Principal Collections
+0.00
+viii.
+Decrease in Unreimbursed Reallocated Principal Collections
+0.00
+ix.
+As of Payment Date
+728,012,332.00
+c.
+Principal Accumulation Account Balance
+i.
+Beginning of Interest Period
+0.00
+ii.
+Controlled Deposit Amount
+0.00
+iii.
+Withdrawal for Principal Payment
+0.00
+iv.
+As of Payment Date
+0.00
+d.
+Collateral Amount
+i.
+End of Prior Monthly Period
+9,353,169,969.00
+ii.
+Beginning of Interest Period
+9,353,169,969.00
+iii.
+As of Payment Date
+9,353,169,969.00
+III. Trust Performance Data (Monthly Period)
+a.
+Gross Trust Yield (Finance Charge Collections + Recoveries / BOP Principal Receivables)
+i.
+Current
+24.8604%
+ii.
+Prior Monthly Period
+24.8835%
+iii.
+Two Months Prior Monthly Period
+25.6208%
+iv.
+Three-Month Average
+25.1216%
+b.
+Payment Rate (Principal Collections / BOP Principal Receivables)
+i.
+Current
+14.4295%
+ii.
+Prior Monthly Period
+14.1635%
+iii.
+Two Months Prior Monthly Period
+14.9742%
+iv.
+Three-Month Average
+14.5224%
+c.
+Gross Charge-Off Rate excluding Fraud (Default Amount for Defaulted Accounts - Fraud Amount / BOP Principal Receivables)
+i.
+Current
+5.6670%
+ii.
+Prior Monthly Period
+5.2387%
+iii.
+Two Months Prior Monthly Period
+5.5709%
+iv.
+Three Months Prior Monthly Period
+5.8787%
+v.
+Three-Month Average
+5.4922%
+vi.
+Four-Month Average
+5.5888%
+d.
+Gross Charge-Off Rate (Default Amount for Defaulted Accounts / BOP Principal Receivables)
+i.
+Current
+5.8315%
+ii.
+Prior Monthly Period
+5.3998%
+iii.
+Two Months Prior Monthly Period
+5.7205%
+iv.
+Three Months Prior Monthly Period
+6.0444%
+v.
+Three-Month Average
+5.6506%
+vi.
+Four-Month Average
+5.7491%
+Page 2 of 9
+e.
+Net Charge-Off Rate excluding Fraud (Default Amount for Defaulted Accounts - Recoveries - Fraud Amount / BOP Principal Receivables)
+i.
+Current
+4.8478%
+ii.
+Prior Monthly Period
+4.5040%
+iii.
+Two Months Prior Monthly Period
+4.8078%
+iv.
+Three Months Prior Monthly Period
+5.0140%
+v.
+Three-Month Average
+4.7199%
+vi.
+Four-Month Average
+4.7934%
+f.
+Net Charge-Off Rate (Default Amount for Defaulted Accounts - Recoveries/ BOP Principal Receivables)
+i.
+Current
+5.0123%
+ii.
+Prior Monthly Period
+4.6651%
+iii.
+Two Months Prior Monthly Period
+4.9575%
+iv.
+Three Months Prior Monthly Period
+5.1796%
+v.
+Three-Month Average
+4.8783%
+vi.
+Four-Month Average
+4.9536%
+g.
+Trust excess spread percentage ((FC Coll - Charged-Off Rec - Monthly Interest +/- Net Swaps - Monthly Servicing Fee) / BOP Principal Receivables)
+14.9827%
+h.
+Default Amount for Defaulted Accounts
+49,857,331.13
+i.
+Recovery Amount
+7,004,251.10
+j.
+Net Charge-Off (Default Amount for Defaulted Accounts - Recoveries)
+42,853,080.03
+k.
+Number of Accounts Charged Off
+24,046
+l.
+Average Account Charge-Off (Net Charge-Off / Number of Accounts Charged Off)
+1,782.13
+m.
+Collections
+i.
+Total Trust Finance Charge Collections
+205,543,508.73
+ii.
+Total Trust Principal Collections
+1,480,407,999.56
+iii.
+Total Trust Collections
+1,685,951,508.29
+n.
+Delinquency Data
+Accounts
+Pctg. of Tot. Accts.
+Total Receivables
+Pctg. of Tot. Recv.
+i.
+1-29 Days Delinquent
+175,777
+1.3774%
+294,044,814.13
+2.7807%
+ii.
+30-59 Days Delinquent
+42,052
+0.3295%
+96,040,229.36
+0.9082%
+iii.
+60-89 Days Delinquent
+26,788
+0.2099%
+71,769,428.42
+0.6787%
+iv.
+90-119 Days Delinquent
+19,747
+0.1547%
+56,362,307.89
+0.5330%
+v.
+120-149 Days Delinquent
+16,534
+0.1296%
+49,571,506.32
+0.4688%
+vi.
+150-179 Days Delinquent
+12,298
+0.0964%
+38,336,694.65
+0.3625%
+vii.
+180 or Greater Days Delinquent
+0
+0.0000%
+0.00
+0.0000%
+Total
+293,196
+2.2974%
+606,124,980.77
+5.7319%
+Page 3 of 9
+IV. Series Performance Data
+a.
+Portfolio Yield (Finance Charge Collections + Recoveries - Aggregate Investor Default Amount + PAA Inv Proceeds / BOP Collateral)
+i.
+Current
+19.0289%
+ii.
+Prior Monthly Period
+19.4837%
+iii.
+Two Months Prior Monthly Period
+19.9003%
+iv.
+Three-Month Average
+19.4709%
+b.
+Base Rate (Noteholder Servicing Fee + Admin Fee + Monthly Interest + Swap Payments - Swap Receipts / BOP Collateral)
+i.
+Current
+4.0658%
+ii.
+Prior Monthly Period
+4.0658%
+iii.
+Two Months Prior Monthly Period
+4.0658%
+iv.
+Three-Month Average
+4.0658%
+c.
+Excess Spread Percentage (Portfolio Yield - Base Rate)
+i.
+Current
+14.9631%
+ii.
+Prior Monthly Period
+15.4179%
+iii.
+Two Months Prior Monthly Period
+15.8344%
+iv.
+Quarterly Excess Spread Percentage
+15.4051%
+V. Investor Information Regarding Distributions to Noteholders
+a.
+The total amount of the distribution to Class A Noteholders per $1000 Note Initial Principal Balance.
+1.850000
+b.
+The amount of the distribution set forth in paragraph a. above in respect of interest on the Class A Notes, per $1000 Note Initial Principal Balance.
+1.850000
+c.
+The amount of the distribution set forth in paragraph a. above in respect of principal on the Class A Notes, per $1000 Note Initial Principal Balance.
+0.000000
+d.
+The total amount of the distribution to Class B Noteholders per $1000 Note Initial Principal Balance.
+2.300000
+e.
+The amount of the distribution set forth in paragraph d. above in respect of interest on the Class B Notes, per $1000 Note Initial Principal Balance.
+2.300000
+f.
+The amount of the distribution set forth in paragraph d. above in respect of principal on the Class B Notes, per $1000 Note Initial Principal Balance.
+0.000000
+g.
+The total amount of the distribution to Class C Noteholders per $1000 Note Initial Principal Balance.
+3.041667
+h.
+The amount of the distribution set forth in paragraph g. above in respect of interest on the Class C Notes, per $1000 Note Initial Principal Balance.
+3.041667
+i.
+The amount of the distribution set forth in paragraph g. above in respect of principal on the Class C Notes, per $1000 Note Initial Principal Balance.
+0.000000

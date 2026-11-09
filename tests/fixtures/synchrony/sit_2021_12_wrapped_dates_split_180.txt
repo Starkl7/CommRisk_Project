@@ -1,0 +1,320 @@
+EX-99.1
+2
+tm222178d1_ex99-1.htm
+EXHIBIT 99.1
+Exhibit 99.1
+Monthly Noteholder's Statement
+Synchrony Card Issuance Trust
+SynchronySeries
+Pursuant to the Amended and Restated Master Indenture, dated as of May 1, 2018 (as amended and supplemented, the “Indenture”) between Synchrony Card Issuance Trust (the “Issuer”) and The Bank of New York Mellon, as indenture trustee (the “Indenture Trustee”), as supplemented by the SynchronySeries Indenture Supplement (as amended and supplemented, the “Indenture Supplement”), dated as of September 26, 2018, between the Issuer and the Indenture Trustee, the Issuer is required to prepare, or cause Synchrony Bank (the “Servicer”), to prepare certain information each month regarding current distributions to the SynchronySeries Noteholders and the performance of the Issuer during the previous month. The information is required to be prepared with respect to the Payment Date as set forth below, and with respect to the performance of the Issuer during the Monthly Period ended as set forth below. Capitalized terms used herein are defined in the Indenture and the Indenture Supplement. The Discount Percentage (as defined in the Transfer Agreement) remains at 0% for all the Receivables purchased by the Issuer until otherwise indicated. The undersigned, an Authorized Officer of the Servicer, does hereby certify as follows:
+Monthly
+Period Beginning:
+12/01/2021
+Monthly
+Period Ending:
+12/31/2021
+Payment
+Date:
+01/18/2022
+Loss
+Cycles in Period:
+28
+I. Trust Receivables Information (Monthly Period)
+a.
+BOP Number of Accounts
+7,484,781
+b.
+EOP Number of Accounts
+7,055,215
+c.
+BOP Aggregate Principal Receivables
+7,640,706,557.87
+d.
+BOP Finance Charge Receivables
+221,147,823.43
+e.
+BOP Discount Option Receivables
+0.00
+f.
+BOP Total Receivables
+7,861,854,381.30
+g.
+Increase in Principal Receivables from Additional Accounts
+0.00
+h.
+Increase in Finance Charge Receivables from Additional Accounts
+0.00
+i.
+Increase in Discount Option Receivables
+0.00
+j.
+Decrease in Principal Receivables due to Account Removal
+0.00
+k.
+Decrease in Finance Charge Receivables due to Account Removal
+0.00
+l.
+EOP Aggregate Principal Receivables
+7,751,789,739.79
+m.
+EOP Finance Charge Receivables
+222,628,862.49
+n.
+EOP Discount Option Receivables
+0.00
+o.
+EOP Total Receivables
+7,974,418,602.28
+p.
+BOP Excess Funding Account Balance
+0.00
+q.
+EOP Excess Funding Account Balance
+0.00
+r.
+EOP Minimum Pool Balance
+2,162,162,163.00
+s.
+EOP Minimum Free Equity Amount
+387,589,486.99
+t.
+EOP Free Equity Amount
+5,589,627,576.79
+II.
+Investor Information (Sum of all Series)*
+a.
+Note Principal Balance
+i.
+Beginning of Interest Period
+1,600,000,000.00
+ii.
+Increase in note principal Balance due to New Issuance
+/ Additional Draws
+0.00
+iii.
+Decrease in Note Principal Balance due to Principal
+Paid and notes Retired
+0.00
+iv.
+As of Payment Date
+1,600,000,000.00
+b.
+Subordinated Transferor Amount
+i.
+Beginning of Interest Period
+562,162,163.00
+ii.
+As of Payment Date
+474,324,325.00
+Page 1 of 11
+c.
+Principal Funding Account Balance
+i.
+Beginning of Interest Period
+0.00
+ii.
+As of Payment Date
+250,000,000.00
+d.
+Collateral Amount
+i.
+Beginning of Interest Period
+2,162,162,163.00
+ii.
+As of Payment Date
+1,824,324,325.00
+* | Throughout this Section II, Beginning of Interest Period Amounts include any issuances that occurred during the Monthly Period related to this report. As of Payment Date amounts include payments to occur on the Payment Date but exclude any issuances occurring after the last day of the Monthly Period related to the report.
+III. Trust Performance Data (Monthly Period)
+a.
+Gross Trust Yield (Finance Charge Collections
++ Recoveries / BOP Principal Receivables)
+i.
+Current
+25.8369%
+ii.
+Three-Month Average
+26.2494%
+b.
+Payment Rate (Principal Collections / BOP
+Principal Receivables)
+i.
+Current
+27.0079%
+ii.
+Three-Month Average
+26.1730%
+c.
+Gross Charge-Off Rate (Default Amount for
+Defaulted Accounts / BOP Principal Receivables)
+i.
+Current
+2.5312%
+ii.
+Prior Monthly Period
+2.5203%
+iii.
+Two Months Prior Monthly Period
+2.7169%
+iv.
+Three Months Prior Monthly Period
+2.6534%
+v.
+Three-Month Average
+2.5895%
+d.
+Net Charge-Off Rate (Default Amount for
+Defaulted Accounts - Recoveries/ BOP Principal Receivables)
+i.
+Current
+1.8384%
+ii.
+Prior Monthly Period
+1.8434%
+iii.
+Two Months Prior Monthly Period
+2.0529%
+iv.
+Three Months Prior Monthly Period
+2.0355%
+v.
+Three-Month Average
+1.9116%
+e.
+Default
+Amount for Defaulted Accounts
+16,117,073.90
+f.
+Recovery
+Amount
+4,411,829.76
+g.
+Net
+Charge-Off (Default Amount for Defaulted Accounts - Recoveries)
+11,705,244.14
+h.
+Number
+of Accounts Charged Off
+6,014
+i.
+Average
+Account Charge-Off (Net Charge-Off / Number of Accounts Charged Off)
+1,946.33
+j.
+Delinquency
+Data
+Accounts
+Pctg.
+of Tot. Accts.
+Total Receivables
+Pctg.
+of Tot. Recv.
+i.
+1-29
+Days Delinquent
+97,928
+1.3880%
+160,269,251.98
+2.0098%
+ii.
+30-59
+Days Delinquent
+17,810
+0.2524%
+38,831,973.53
+0.4870%
+iii.
+60-89
+Days Delinquent
+9,991
+0.1416%
+26,635,488.02
+0.3340%
+iv.
+90-119
+Days Delinquent
+7,484
+0.1061%
+22,157,037.44
+0.2779%
+v.
+120-149
+Days Delinquent
+5,951
+0.0843%
+18,399,401.56
+0.2307%
+vi.
+150-179
+Days Delinquent
+4,443
+0.0630%
+14,572,934.46
+0.1827%
+vii.
+180
+or Greater Days Delinquent
+0
+0.0000%
+0.00
+0.0000%
+Total
+143,607
+2.0355%
+280,866,086.99
+3.5221%
+Page 2 of 11
+IV.
+Series Performance Data
+December
+November
+October
+Monthly Period
+Monthly Period
+Monthly
+Period
+(a)
+Portfolio Yield
+23.31%
+23.29%
+23.48%
+(b)
+Base Rate
+3.94%
+3.94%
+3.94%
+(a)-
+(b) = Excess Spread Percentage
+19.36%
+19.35%
+19.54%
+Three
+Month Average Excess Spread Percentage
+19.42%
+18.28%
+17.00%
+V. Collections and Allocations
+Trust
+Series
+a.
+Finance Charge Collections (excluding
+f.)
+164,509,922.73
+46,552,911.01
+b.
+Servicing Fee Retained
+12,734,511.08
+3,603,603.68
+c.
+Principal Collections
+2,063,592,269.77
+583,953,999.15
+d.
+Default Amount
+16,117,073.90
+4,560,799.12
+e.
+Net Swap Receipts
+0.00
+f.
+Investment Earnings Treated as Finance Charge Collections
+0.00
