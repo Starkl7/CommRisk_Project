@@ -92,6 +92,15 @@ def cmd_extract(args):
     print(f"{args.trust}: {len(rows)} rows -> {out.name}; no statement in {len(skipped)} filings: {skipped}")
 
 
+def cmd_panel(args):
+    """Combine per-trust panels into data/processed/panel.csv and print QA findings."""
+    from . import panel
+    out = panel.build()
+    out.to_csv(config.PROCESSED_DIR / "panel.csv", index=False)
+    print(out.groupby("issuer")["month"].agg(["count", "min", "max"]).to_string())
+    print("QA issues:", panel.qa(out) or "none")
+
+
 def main():
     p = argparse.ArgumentParser(prog="commrisk")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -105,6 +114,7 @@ def main():
     e = sub.add_parser("extract")
     e.add_argument("trust")
     e.set_defaults(fn=cmd_extract)
+    sub.add_parser("panel").set_defaults(fn=cmd_panel)
     args = p.parse_args()
     args.fn(args)
 
