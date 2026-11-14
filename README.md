@@ -33,4 +33,4 @@ Then run `notebooks/final.ipynb`. Results: see [WRITEUP.md](WRITEUP.md) and `fig
 
 - `commrisk/extractors/` one extractor per trust behind a common schema (`base.py`); `panel.py` combines them; `analysis.py`, `earnings_info.py` the signal study.
 - `data/processed/` SEC-derived panels (tracked), regression result tables (tracked), WRDS extracts (git-ignored, licensed).
-- Each trust's extractor was validated against the report's own identities and re-parsed independently; see the commit history.
+- Each extractor was validated against the report's own identities and then re-parsed in full by a separate AI reviewer with its own parser (Discover, COMET, Amex, WFN and both Synchrony trusts); see the commit history.
