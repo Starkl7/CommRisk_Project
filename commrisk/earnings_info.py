@@ -8,12 +8,16 @@ announcement (public 68 / 38 / 7 days before, on average) the signal is `stress`
                   snapshot within 35 days after it (and before the announcement), scaled by |base consensus|
   surprise_resid= actual - consensus at the end of that window, i.e. the part analysts did NOT absorb after the filing
 Higher stress = worse credit, so a signal that is informative and not fully priced in consensus gives NEGATIVE betas.
-FINDINGS (referee-validated): the price-scaled surprise on the quarter-end report is -0.29% of price per unit of stress
-(p .003, 28 quarters; one sd of stress = -0.40% of price, ~47% of the mean |surprise|) and is the only result that survives
-multiple-testing correction (Holm .009). It is a TIME-SERIES credit-cycle effect, not issuer-specific information: with
-quarter fixed effects it falls to -0.22 (p .18); it is carried by 2020 (reserve build, then release) and absent in 2022+
-and 2024+. Percent-of-consensus surprise is fragile (near-zero EPS in Q2 2020), revisions are small and only significant
-ex-2020, and the 2025+ sample (3 quarters) is noise. Provision data to test the reserve mechanism is unavailable.
+FINDINGS (see results_earnings_info.csv; an independent referee reproduced the headline numbers): the price-scaled surprise
+on the quarter-end report is -0.29% of price per unit of stress (p .003, 24 quarters, 114 events). One sd of stress
+in this sample (1.54) is -0.45% of price, about 52% of the mean absolute surprise (0.87%). Price scaling is the best of
+several scalings (percent-of-consensus p .15, beat dummy p .09), so the Holm-adjusted p in the results file (m = 4: price-
+scaled surprise, beat, revision all reports, revision first-month report) is a within-family number defined after the fact.
+The estimate keeps a similar size with quarter fixed effects (-0.23, p .15) and excluding 2020 (-0.22, p .046) but is not
+distinguishable from zero once common quarter shocks are removed, so issuer-specific information cannot be ruled out;
+2020 alone is -1.38 (p .014). Percent-of-consensus surprise is fragile (near-zero EPS in Q2 2020); revisions after the
+filing are small (all reports p .65; significant excluding 2020 and from 2022 on); the 2025+ sample is six quarters
+(percent surprise only, p .49). Provision data to test a reserve mechanism is unavailable.
 Inference: OLS with issuer fixed effects, SEs clustered by fiscal quarter (issuers announce around the same dates);
 permutation p-values shuffle stress across quarters within issuer. Percent surprises are winsorized at 1/99%.
 """
@@ -171,6 +175,18 @@ def main():
     res["perm_p"] = np.nan
     res.loc[res.spec == "quarter-end report (7d before)", "perm_p"] = permutation_p(q3, "surprise")
     res.loc[res.spec == "all 3 reports, revision after filing", "perm_p"] = permutation_p(ev, "revision")
+    fam = ["quarter-end, price-scaled", "quarter-end, beat dummy", "all 3 reports, revision after filing",
+           "first-month report, revision"]
+    m = res.spec.isin(fam)
+    res["holm_p_family4"] = np.nan
+    res.loc[m, "holm_p_family4"] = (res.loc[m, "p"] * len(fam)).clip(upper=1.0).where(res.loc[m, "p"] == res.loc[m, "p"].min(),
+                                                                                       np.nan)
+    # Holm step-down over the 4 family p-values
+    order = res.loc[m].sort_values("p").index
+    run_max = 0.0
+    for k, i in enumerate(order):
+        run_max = max(run_max, min(1.0, (len(fam) - k) * res.loc[i, "p"]))
+        res.loc[i, "holm_p_family4"] = run_max
     res.to_csv(config.PROCESSED_DIR / "results_earnings_info.csv", index=False)
     pd.set_option("display.width", 220)
     print(f"events: {ev[['issuer','fpedats']].drop_duplicates().shape[0]} issuer-quarters, {len(ev)} issuer-quarter-reports")
