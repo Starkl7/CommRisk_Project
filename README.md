@@ -1,5 +1,7 @@
 # CommRisk: Credit Card Trust 10-D Filings as an Early Credit Risk Signal
 
+Team: Dhrubojeet Haldar, Subham Khinchi, Paras Gupta · NC State, Financial Risk Management in Commercial Banks
+
 See [PROJECT_SUMMARY.md](PROJECT_SUMMARY.md) for the research question and plan.
 
 ## Setup

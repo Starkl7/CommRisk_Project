@@ -1,6 +1,6 @@
 # Credit card trust 10-D filings as an early credit-risk signal
 
-*NC State, Financial Risk Management in Commercial Banks. Numbers come from `notebooks/final.ipynb` (figures in `figures/`) and the committed result tables in `data/processed/results_*.csv`, except items marked "reviewer scratch", which come from independent reviewers' analyses whose scripts are not in this repo.*
+*Dhrubojeet Haldar, Subham Khinchi, Paras Gupta · NC State, Financial Risk Management in Commercial Banks. Numbers come from `notebooks/final.ipynb` (figures in `figures/`) and the committed result tables in `data/processed/results_*.csv`, except items marked "reviewer scratch", which come from independent reviewers' analyses whose scripts are not in this repo.*
 
 ## Question
 Credit-card issuers securitize receivables into master trusts that file a monthly servicer report (SEC Form 10-D, Exhibit 99) with charge-offs, recoveries, delinquencies, payment rate and yield. The reports are public about two weeks after month end (median lag 15 days, maximum 27). Do they give an earlier read on issuer credit risk than earnings, and does the equity market price it?
