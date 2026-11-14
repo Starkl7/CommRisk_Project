@@ -17,3 +17,6 @@ pgpass.conf
 data/raw/*
 !data/raw/.gitkeep
 .DS_Store
+
+# Licensed WRDS/CRSP/Compustat extracts: do not commit or redistribute
+data/processed/market_*.csv

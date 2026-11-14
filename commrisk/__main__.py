@@ -114,6 +114,7 @@ def main():
     e = sub.add_parser("extract")
     e.add_argument("trust")
     e.set_defaults(fn=cmd_extract)
+    sub.add_parser("market").set_defaults(fn=lambda a: __import__("commrisk.market", fromlist=["main"]).main())
     sub.add_parser("panel").set_defaults(fn=cmd_panel)
     args = p.parse_args()
     args.fn(args)
