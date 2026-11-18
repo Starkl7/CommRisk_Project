@@ -1,0 +1,43 @@
+:root {
+  --ink: #1B2433;
+  --muted: #4B5565;
+  --paper: #F5F3EE;
+  --paper2: #E9E6DD;
+  --night: #101C2C;
+  --night-text: #E6EAF0;
+  --night-muted: #AEB8C7;
+  --teal: #0F7B83;
+  --stress: #C0412B;
+}
+body { font-family: 'Inter', Arial, sans-serif; color: var(--ink); }
+section { background: var(--paper); padding: 128px 128px 160px; counter-increment: page; font-family: 'Inter', Arial, sans-serif; }
+section h1, section h2, section h3 { font-family: 'Space Grotesk', Arial, sans-serif; color: var(--ink); }
+section h2 { font-size: 64px; line-height: 1.1; font-weight: 600; margin: 0; }
+section h3 { font-size: 40px; font-weight: 600; }
+section p { font-size: 32px; line-height: 1.35; color: var(--muted); }
+.dark { background: var(--night); }
+.dark h1, .dark h2, .dark h3 { color: var(--night-text); }
+.dark p { color: var(--night-muted); }
+.eyebrow { font-size: 24px; font-weight: 600; letter-spacing: 3px; color: var(--teal); text-transform: uppercase; }
+.dark .eyebrow { color: #5CC5CC; }
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; height: 32px; display: flex; justify-content: space-between; font-size: 24px; color: var(--muted); }
+.foot::after { content: counter(page); }
+.pad { padding-top: 40px; }
+.row { display: flex; gap: 48px; margin-top: 56px; }
+.card { flex: 1; background: #FFFFFF; border: 2px solid var(--paper2); padding: 40px; border-radius: 16px; }
+.card h3 { margin: 0 0 16px 0; font-size: 40px; }
+.card p { font-size: 28px; margin: 0; }
+.stat { font-family: 'Space Grotesk', Arial, sans-serif; font-size: 120px; font-weight: 600; line-height: 1; color: var(--teal); }
+.stat.red { color: var(--stress); }
+.cap { font-size: 28px; color: var(--muted); }
+.fig { display: block; margin-top: 40px; border-radius: 8px; }
+.src { font-size: 24px; color: var(--muted); }
+.cols { display: flex; gap: 64px; margin-top: 48px; align-items: flex-start; }
+.col { flex: 1; }
+.col p { font-size: 32px; margin: 0 0 24px 0; }
+.tag { display: inline-block; font-size: 24px; font-weight: 600; padding: 8px 20px; border-radius: 999px; background: var(--teal); color: #FFFFFF; }
+.tag.red { background: var(--stress); }
+.tag.grey { background: #6B7280; }
+.cover-title { font-size: 104px; line-height: 1.05; font-weight: 600; margin: 24px 0 0 0; max-width: 1500px; }
+.cover-sub { font-size: 36px; margin-top: 40px; max-width: 1300px; }
+.cover-meta { font-size: 28px; margin-top: 64px; }
