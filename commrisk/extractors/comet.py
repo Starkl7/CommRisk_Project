@@ -11,7 +11,7 @@ Definitions (as reported by Capital One):
   * dq_*               fraction of end-of-month total receivables
   * principal_payment_rate  monthly principal collections / adjusted beginning principal receivables
   * portfolio_yield    'Collections of Finance Charge Receivables' annualized on adjusted beginning principal
-                       receivables. NOTE: Capital One's figure includes interchange and recoveries
+                       receivables. Capital One's figure includes interchange and recoveries
                        (Discover's FCC yield excludes principal recoveries), so levels are not comparable
                        across issuers; compare changes within issuer. Because recoveries are inside this
                        yield, "yield minus net charge-offs" double counts them for COMET: use

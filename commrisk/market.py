@@ -9,7 +9,7 @@ Issuer -> parent equity (CRSP permno, checked against crsp.msenames):
   synchrony 14776 SYF | wfn 89002 ADS (Alliance Data Systems, renamed Bread Financial / BFH 2022-04; same permno).
 Caveat: WFN's parent also owned other businesses (LoyaltyOne until 2021-11), and Synchrony/Amex/COF securitize only
 part of their card books, so equity returns reflect the whole business, not just the trust.
-CRSP in this subscription ends 2024-12-31, so equity tests cover filings through 2024-12.
+CRSP in this subscription ends 2024-12-31, so equity tests use filings through 2024-11.
 """
 import os
 

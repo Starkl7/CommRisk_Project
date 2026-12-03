@@ -95,11 +95,11 @@ cards3(s, [
 
 # 3 data
 s = base("Data", "631 issuer-months from six trusts", dark=True,
-         notes="Each issuer formats its report differently, which was the main cost of the project. Discover Dec 2020 was image-only and was transcribed by hand. WFN published no statement Sep 2022 to May 2023.")
+         notes="Each issuer formats its report differently, which was the main cost of the project. Discover Dec 2020 was image-only and was transcribed from the image files. WFN published no statement Sep 2022 to May 2023.")
 cards3(s, [
     dict(stat="631", head="", body="issuer-months, Dec 2015 – Sep 2026: Amex, Capital One, Discover, Synchrony (two trusts, summed), Bread Financial"),
     dict(stat="6", head="", body="trusts, five extractors behind a common schema, each tested against the report's own arithmetic"),
-    dict(stat="126", head="", body="tests with hand-read expected values; each extractor cross-checked by a second, independently written parser")], dark=True)
+    dict(stat="126", head="", body="tests with hand-read expected values; each extractor re-parsed with a second implementation")], dark=True)
 
 # 4 signal
 s = base("The signal", "Charge-offs and delinquencies move together, and with the cycle",
@@ -119,22 +119,22 @@ text(s, 7.7, 2.2, 5, 4, ["The first month of a quarter is public a median of 67.
 s = base("Does the stock price it?", "No detectable price reaction around the filing",
          notes="Estimates are imprecise: with five issuers and 53–71 test months each we cannot rule out modest underpricing.")
 pic(s, "fig3_event_windows.png", 0.7, 2.1, 7.4, 4.6)
-text(s, 8.5, 2.2, 4.4, 4.5, ["Before −0.61% · At filing +0.06% · Next month −0.37% · Earnings day −0.19%",
+text(s, 8.5, 2.2, 4.4, 4.5, ["Before −0.61% · At filing +0.06% · After filing −0.37% · Earnings day −0.19%",
                              "None is significant. Every confidence interval includes zero, and the intervals are wide.",
-                             "Per +1 unit of stress, 337 filings. Detectable effect about 1.5% per unit next month, 0.5% at filing."], 17)
+                             "Per +1 unit of stress, 337 filings. Detectable effect about 1.5% per unit after the filing, 0.5% at filing."], 17)
 
 # 7 surprise
 s = base("Does it line up with earnings?", "Higher stress goes with worse EPS surprises",
          notes="Holm-adjusted p is 0.013 within a four-test family chosen after the fact; price scaling is the best of several scalings. Right panel: stress and surprises share a common 2020 swing, so issuer-specific information cannot be separated out.")
 pic(s, "fig4_earnings_surprise.png", 0.7, 2.0, 11.9, 4.2)
-text(s, 0.7, 6.4, 11.9, 0.6, "−0.29% of price per unit of stress (p = 0.003, 114 events); highest-stress tercile misses consensus 44% of quarters vs 22–30%.", 15, True)
+text(s, 0.7, 6.4, 11.9, 0.6, "−0.29% of price per unit of stress (p = 0.003, 114 events); highest-stress tercile misses consensus 44% of 143 issuer-quarters vs 22–30%.", 15, True)
 
 # 8 survives
-s = base("What holds up", "One result stays significant, but we cannot separate it from the cycle",
+s = base("What holds up", "One result is significant, but not distinguishable from the common cycle",
          notes="About 80 further specifications were examined (scripts not included); everything beyond price-scaled surprise is exploratory. Percent-of-consensus surprise is distorted by near-zero EPS in Q2 2020.")
 cards3(s, [
     dict(tag="Strongest", head="EPS surprise", body="−0.29% of price per unit of stress (p = 0.003). One sd ≈ 0.45% of price, about 52% of the average absolute surprise. Holm p = 0.013 in a four-test family."),
-    dict(tag="Fragile", tagcolor=RED, head="Robustness checks", body="With quarter fixed effects: −0.23%, p = 0.15. 2020 alone: −1.38% (4 quarters). Excluding 2020: −0.22%, p = 0.046. Analyst revisions: not significant pooled; significant only in uncorrected post-hoc subsamples."),
+    dict(tag="Fragile", tagcolor=RED, head="Sensitivity checks", body="With quarter fixed effects: −0.23%, p = 0.15. 2020 alone: −1.38% (4 quarters). Excluding 2020: −0.22%, p = 0.046. Analyst revisions: not significant pooled; significant only in uncorrected post-hoc subsamples."),
     dict(tag="Not tested", tagcolor=GREY, head="Reported credit", body="No reported net charge-offs or provisions for these issuers in WRDS, so “leads reported credit” is untested.")])
 
 # 9 limits
@@ -149,15 +149,15 @@ text(s, 7.0, 2.3, 5.6, 0.5, "Next", 22, True)
 text(s, 7.0, 2.9, 5.6, 4, ["• FFIEC call-report card charge-offs by issuing bank",
                            "• Bond and ABS spreads as a pricing test",
                            "• EDGAR acceptance timestamps for sharper event windows",
-                           "• Six 2025+ quarters exist and point the other way (p = 0.49); more are needed"], 17, False, GREY)
+                           "• Re-test as 2025+ quarters accrue (six so far, opposite sign, p = 0.49)"], 17, False, GREY)
 
 # 10 takeaway
 s = base("Takeaway", "Filings are public weeks before earnings and co-move with credit; we find no detectable market reaction.", dark=True,
          notes="Close with the summary: early data that moves with credit and earnings surprises; no detectable mispricing at this sample size.", title_size=30)
 cards3(s, [
     dict(stat="67.5/37.5/7", head="", body="median days public before earnings"),
-    dict(stat="p = 0.003", head="", body="stress vs EPS surprise, largely a shared cycle"),
-    dict(stat="~1.5%", head="", body="smallest next-month price effect we could detect")], dark=True, y=3.3, h=2.6)
+    dict(stat="p = 0.003", head="", body="stress vs EPS surprise, not separable from the common cycle"),
+    dict(stat="~1.5%", head="", body="smallest after-filing price effect we could detect")], dark=True, y=3.3, h=2.6)
 text(s, 0.7, 7.0, 8, 0.3, "Code, notebook and writeup in the repo", 11, False, LIGHT_GREY)
 
 prs.core_properties.title = "Credit Card Trust 10-D Signal"

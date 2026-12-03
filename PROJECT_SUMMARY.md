@@ -18,7 +18,7 @@ Do monthly credit card securitization trust data (SEC Form 10-D) give an earlier
   - Discover Card Execution Note Trust
   - Synchrony Credit Card Master Note Trust
   - World Financial Network Credit Card Master Note Trust (Bread Financial)
-- Planned scale: roughly 500 documents. The final panel has 631 issuer-months from six trusts.
+- Planned scale: roughly 500 filings.
 
 ## EDGAR workflow
 1. Look up each trust's CIK (EDGAR company search).
@@ -37,8 +37,6 @@ Each issuer formats its servicer report differently, so expect one extractor per
 - Lead/lag test: trust metrics vs issuer equity returns and earnings-reported credit metrics.
 - Peer comparison across issuers during stress windows.
 - Frame as a signal study (data to price), not just credit monitoring.
-
-
 
 ## Deliverables
 - One notebook, short writeup, 8-10 slides, code repository.

@@ -8,7 +8,7 @@
   "sections": {
     "s1": {"description": "The question and the data", "start": "cover"},
     "s2": {"description": "What the filings show and when", "start": "signal"},
-    "s3": {"description": "Does the market price it, and does it predict earnings", "start": "prices"},
+    "s3": {"description": "Does the market price it, and does it line up with earnings surprises", "start": "prices"},
     "s4": {"description": "What holds up, limits, takeaway", "start": "survives"}
   },
   "faces": {

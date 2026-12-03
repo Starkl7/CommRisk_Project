@@ -8,14 +8,14 @@ No statement exists for Sep-2022 .. May-2023 (10-Ds filed 2022-10 .. 2023-06): t
 series matured, 'there is no Monthly Noteholder's Statement attached hereto'. Those filings yield no row.
 
 Definitions (WFN's own, which differ from the other trusts):
-  * receivables  End of Month PRINCIPAL receivables, the base of WFN's delinquency percentages (others use total)
+  * receivables  End of Month principal receivables, the base of WFN's delinquency percentages (others use total)
   * dq_*         31-60, 61-90 and 91+ (91-120, 121-150, 151+) days as a share of end principal receivables;
                  the 1-30 day bucket is excluded so dq_30plus is comparable with the other trusts (WFN's printed
                  'Total delinquencies' includes 1-30 days)
   * gross/net charge-off rate   as printed: amount * 12 / end-of-month principal receivables (annualized)
   * principal_payment_rate   principal collections / (beginning principal + any positive net addition of principal
                  receivables), computed here, as COMET does ('adjusted beginning principal'). WFN's printed 'Monthly
-                 Payment Rate' is TOTAL collections (principal + finance charge) over that same base: it equals
+                 Payment Rate' is total collections (principal + finance charge) over that same base: it equals
                  total/beginning in 115 months and total/(beginning + net addition) in the 5 months with a large
                  addition (2017-12, 2018-09, 2020-07, 2021-06, 2025-08). 2016-12 prints 17.12% against 17.92% by either
                  base (unexplained; flagged). Not day-normalized (Amex normalizes to 30 days).

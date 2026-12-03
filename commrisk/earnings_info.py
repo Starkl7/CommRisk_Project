@@ -1,12 +1,12 @@
-"""Do the trust reports carry information about the NEXT earnings release? (EPS surprises and analyst revisions.)
+"""Do the trust reports carry information about the next earnings release? (EPS surprises and analyst revisions.)
 
 Event = (issuer, fiscal quarter). For each of the quarter's three monthly trust reports filed before the earnings
-announcement (public 68 / 38 / 7 days before, on average) the signal is `stress` (commrisk.analysis.signal).
+announcement (public a median of 67.5 / 37.5 / 7 days before) the signal is `stress` (commrisk.analysis.signal).
   surprise      = (actual - last consensus mean before the announcement) / |that consensus|   [percent surprise]
   surprise_px   = same numerator scaled by the stock price (CRSP, available to 2024-12 only)
   revision      = change in the consensus mean from the last snapshot before the filing's public_date to the last
                   snapshot within 35 days after it (and before the announcement), scaled by |base consensus|
-  surprise_resid= actual - consensus at the end of that window, i.e. the part analysts did NOT absorb after the filing
+  surprise_resid= actual - consensus at the end of that window, i.e. the part analysts did not absorb after the filing
 Higher stress = worse credit, so a signal that is informative and not fully priced in consensus gives negative betas.
 Results: see results_earnings_info.csv and WRITEUP.md.
 Inference: OLS with issuer fixed effects, SEs clustered by fiscal quarter (issuers announce around the same dates);

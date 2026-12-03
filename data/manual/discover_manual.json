@@ -1,10 +1,16 @@
 {
-  "_provenance": "Values transcribed (AI-assisted) from the four JPG pages of the Exhibit 99.1 certificate, because EDGAR filed this one as images, not text. Verified by identities: delinquency buckets sum to the printed total, gross - recoveries = net (Master Trust and Investor columns), rates reconcile, principal + finance charge collections = total collections. To re-check, fetch the four images (they are saved locally under the git-ignored data/raw/discover_2020_12_images/); URL pattern https://www.sec.gov/Archives/edgar/data/1407200/000140720021000003/a2007-cccertstatement011001.jpg (001-004).",
+  "_provenance": "Transcribed from the four JPG pages of the Dec-2020 Exhibit 99.1 certificate (filed as images, not text). Checked against the report's own identities: delinquency buckets sum to the printed total, gross - recoveries = net (Master Trust and Investor columns), rates reconcile, principal + finance charge collections = total collections.",
   "0001407200-21-000003": {
     "period_end": "2020-12-31",
     "receivables": 27296209857.37,
-    "dq_amounts": {"30-59": 102280181.94, "60-89": 80443032.55, "90-119": 70955759.70,
-                   "120-149": 53424535.23, "150-179": 50759677.65, "180+": 0.00},
+    "dq_amounts": {
+      "30-59": 102280181.94,
+      "60-89": 80443032.55,
+      "90-119": 70955759.7,
+      "120-149": 53424535.23,
+      "150-179": 50759677.65,
+      "180+": 0.0
+    },
     "dq_total_amount": 357863187.07,
     "gross_chargeoffs_amt": 52380015.01,
     "recoveries_amt": 17359473.95,
@@ -12,7 +18,7 @@
     "gross_chargeoff_rate": 0.0236,
     "net_chargeoff_rate": 0.0158,
     "principal_payment_rate": 0.2575,
-    "portfolio_yield": 0.1380,
+    "portfolio_yield": 0.138,
     "source_url": "https://www.sec.gov/Archives/edgar/data/1407200/000140720021000003/a2007-cccertstatement011.htm"
   }
 }

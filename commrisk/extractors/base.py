@@ -3,8 +3,8 @@
 Units (the same for every trust, so panels are comparable):
   * *_amt         US dollars
   * dq_*          fraction of ending receivables (0.0040 = 0.40%), a month-end stock
-  * *_rate        fraction; gross/net charge-off rates are ANNUALIZED, principal_payment_rate is MONTHLY
-  * portfolio_yield  ANNUALIZED fraction
+  * *_rate        fraction; gross/net charge-off rates are annualized, principal_payment_rate is monthly
+  * portfolio_yield  annualized fraction
 Any field a report does not provide is left as None (NaN), never guessed.
 """
 import html as _html

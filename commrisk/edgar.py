@@ -1,4 +1,4 @@
-"""Polite SEC EDGAR client: User-Agent on every request, rate limit, retries, on-disk cache.
+"""Rate-limited SEC EDGAR client: User-Agent on every request, rate limit, retries, on-disk cache.
 
 Cache hits never touch the network and never count against the rate limit.
 """

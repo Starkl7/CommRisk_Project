@@ -3,14 +3,14 @@
 One row per issuer per calendar month (the month of the report's period_end; Synchrony's old trust ended periods on
 the 21st until Apr-2017, which still falls in the same calendar month). Issuers: amex, comet, discover, wfn, synchrony.
 
-Synchrony is the SUM of two registrants (Master Note Trust 'synchrony' and Card Issuance Trust 'synchrony_sit', 2018-09
+Synchrony is the sum of two registrants (Master Note Trust 'synchrony' and Card Issuance Trust 'synchrony_sit', 2018-09
 to 2023-04 both report): amounts are added; dq_* are receivables-weighted (= summed dq amounts / summed receivables);
 charge-off, payment and yield rates are weighted by each trust's BOP principal receivables, recovered as
 gross_chargeoffs_amt * 12 / gross_chargeoff_rate (exact for the x12 convention the reports use).
 Align on `public_date` (the later filing date), never on `month`: reports are filed 8-27 days after period end.
 `level_break` marks months whose receivables level is not comparable with the prior month; `irregular_period` marks
 Synchrony's 21st-ending periods and the 40-day 2017-05 period (amounts there are not month-comparable; rates are prorated).
-Unit mix: payment rate is monthly; charge-off rates and yield are annualized. Levels are NOT comparable across issuers (yield, denominators and payment-rate bases differ); use within-issuer changes.
+Unit mix: payment rate is monthly; charge-off rates and yield are annualized. Levels are not comparable across issuers (yield, denominators and payment-rate bases differ); use within-issuer changes.
 """
 import pandas as pd
 

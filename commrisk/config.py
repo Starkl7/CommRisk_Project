@@ -23,7 +23,7 @@ TRUSTS = {
 
 
 # Verified CIKs (look up candidates with `python -m commrisk resolve "<name>"`).
-# Each was confirmed against the entity name in data.sec.gov/submissions on 2026-11-08.
+# Each was checked against the entity name in the SEC submissions API (data.sec.gov/submissions).
 # COMET files jointly with Capital One Master Trust (922869) and Capital One Funding LLC (1162387);
 # its 10-Ds bundle several Exhibit 99 statements, so the extractor must pick COMET's own.
 TRUST_CIKS: dict[str, str] = {

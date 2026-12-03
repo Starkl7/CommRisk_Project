@@ -4,7 +4,7 @@ The 99.2 DiscoverSeries noteholder statement has no collateral performance data,
 Metrics are the Master Trust totals (first dollar column), not the series-investor column.
 Reports from 2026 (defeasance of the Note Trust) contain no performance data and yield no row.
 
-Definitions (verified against the source reports):
+Definitions (as printed in the source reports):
   * receivables  total Master Trust receivables at month end (principal + finance charges), ~1% above the
                  Principal Receivables that the reported charge-off rates use, so amt*12/receivables runs
                  ~1% below the reported rate. Use the reported *_rate fields for rates.
@@ -180,7 +180,7 @@ def _chargeoffs_scrambled(T: str) -> tuple[dict, str]:
     triples = {(g, r, n) for g, r, n in itertools.permutations(amts, 3) if r > 0 and n > 0 and abs(g - r - n) < 0.011}
     if len(pcts) != 3 or not triples:
         return {}, "charge-off values did not reconcile"
-    # Rates print in label order: gross, recoveries, net (NOT sorted: recoveries can exceed net).
+    # Rates print in label order: gross, recoveries, net (not sorted: recoveries can exceed net).
     gr, rr, nr = pcts
     if abs(gr - rr - nr) > 0.011:
         return {}, "charge-off rates did not reconcile"

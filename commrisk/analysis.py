@@ -6,9 +6,9 @@ Using year-over-year changes removes seasonality; the z-scores use only data up 
 Higher stress = worse credit, so a market that prices it should show negative excess returns.
 
 Windows (trading days relative to d0 = first trading day on/after public_date; excess = stock - CRSP value-weighted):
-    pre   [-21, -1]  stock already moved before the filing  -> market anticipated it
-    event [ 0, +1]   reaction to the filing itself          -> priced on release
-    post  [+2, +21]  drift after the filing                 -> not yet priced
+    pre   [-21, -1]  return in the month before the filing   (reported as 'before')
+    event [ 0, +1]   reaction to the filing itself           (reported as 'at filing')
+    post  [+2, +21]  drift after the filing                  (reported as 'after')
 Inference: OLS with issuer fixed effects, standard errors clustered by calendar month (issuers file on similar days).
 CRSP ends 2024-12-31, so equity tests use filings through 2024-11.
 
@@ -68,8 +68,8 @@ def window_returns(sig: pd.DataFrame, rets: pd.DataFrame) -> pd.DataFrame:
 def regress(df: pd.DataFrame, y: str):
     d = df.dropna(subset=["stress", y]).copy()
     m = smf.ols(f"{y} ~ stress + C(issuer)", data=d).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(d["month"])[0]})
-    # per +1 UNIT of stress (average of two z-scores; its out-of-sample sd is ~1.5 because the z-scores use
-    # expanding windows, so per-sd effects are ~1.5x larger)
+    # per +1 unit of stress (average of two z-scores; its sample sd is about 1.54, so per-sd effects are
+    # about 1.5x larger)
     return {"window": y, "n": int(m.nobs), "beta_pct_per_unit": 100 * m.params["stress"],
             "se": 100 * m.bse["stress"], "t": m.tvalues["stress"], "p": m.pvalues["stress"],
             "stress_sd": d["stress"].std()}
@@ -77,7 +77,7 @@ def regress(df: pd.DataFrame, y: str):
 
 def earnings_day(sig: pd.DataFrame, rets: pd.DataFrame, earn: pd.DataFrame) -> pd.DataFrame:
     """Excess return on [0, +1] around each earnings announcement vs the stress known before it: the quarter's last
-    month (public 1-23 days before the release). If the market had already priced the trust data, this is ~0."""
+    month (public 1-23 days before the release). A reaction to the trust data would show up as a nonzero coefficient."""
     rets = rets.copy()
     rets["date"] = pd.to_datetime(rets["date"])
     rets["ex"] = np.log1p(rets["ret"]) - np.log1p(rets["vwretd"])

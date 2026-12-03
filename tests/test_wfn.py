@@ -25,7 +25,7 @@ def test_payment_rate_base_is_widened_by_a_positive_net_addition():
     assert d["principal_payment_rate"] == pytest.approx(1_001_934_865.98 / (5_516_861_422.23 + 970_255_939.43), abs=1e-6)
     assert d["principal_payment_rate"] == pytest.approx(0.1544, abs=1e-4)
     assert not any("payment rate" in p for p in problems)  # printed 18.02% = total collections / widened base
-    # a net REMOVAL (2018-10, -$89.8M) does not widen the base
+    # a net removal (2018-10, -$89.8M) does not widen the base
     d2, _, _ = load("2018_10_ten_series")
     assert d2["principal_payment_rate"] == pytest.approx(903_514_396.17 / 7_335_691_394.82, abs=1e-6)
 
@@ -80,7 +80,7 @@ def test_median_ignores_an_outlier_series_yield_2017_08():
 
 def test_net_removal_sign_and_rollforward_2018_10():
     d, problems, raw = load("2018_10_ten_series")
-    assert not problems and raw["net_add"] == pytest.approx(-89_829_259.24)  # a REMOVAL, printed in parentheses
+    assert not problems and raw["net_add"] == pytest.approx(-89_829_259.24)  # a removal, printed in parentheses
     assert d["receivables"] == pytest.approx(7_295_929_676.02)
     assert (d["gross_chargeoff_rate"], d["net_chargeoff_rate"]) == pytest.approx((0.1025, 0.0834))
     assert d["portfolio_yield"] == pytest.approx(0.3397)  # nine series at 33.97, one at 29.11

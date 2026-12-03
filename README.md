@@ -6,7 +6,7 @@ Team: Dhrubojeet Haldar, Subham Khinchi, Paras Gupta · NC State, Financial Risk
 
 ## Setup
 
-Tested on Python 3.13 (pandas segfaults on 3.15, so `pyproject.toml` caps `requires-python` below 3.15).
+Tested on Python 3.13; `pyproject.toml` requires Python below 3.15.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
@@ -39,5 +39,5 @@ Then run `notebooks/final.ipynb`. Results: see [WRITEUP.md](WRITEUP.md) and `fig
 
 - `commrisk/extractors/` one extractor per trust behind a common schema (`base.py`); `panel.py` combines them; `analysis.py`, `earnings_info.py` the signal study.
 - `data/processed/` SEC-derived panels (tracked), regression result tables (tracked), WRDS extracts (git-ignored, licensed).
-- Each extractor is checked against the report's own identities (bucket sums, gross - recoveries = net) and has hand-read tests; a second, independently written parser re-checked every row.
+- Each extractor is checked against the report's own identities (bucket sums, gross - recoveries = net) and has hand-read tests; every row was also re-parsed with a second implementation (not included).
 - `deck/` slide source and the PPTX; `notebooks/final.ipynb` is the main deliverable notebook.
