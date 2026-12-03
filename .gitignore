@@ -20,3 +20,4 @@ data/raw/*
 
 # Licensed WRDS/CRSP/Compustat extracts: do not commit or redistribute
 data/processed/market_*.csv
+LINKEDIN_POST.md
