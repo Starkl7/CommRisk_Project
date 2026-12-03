@@ -8,7 +8,7 @@ Issuer -> parent equity (CRSP permno, checked against crsp.msenames):
   amex 59176 AXP | comet 81055 COF | discover 92121 DFS (acquired by COF 2025; CRSP data ends 2024-12-31)
   synchrony 14776 SYF | wfn 89002 ADS (Alliance Data Systems, renamed Bread Financial / BFH 2022-04; same permno).
 Caveat: WFN's parent also owned other businesses (LoyaltyOne until 2021-11), and Synchrony/Amex/COF securitize only
-part of their card books, so equity reacts to far more than the trust.
+part of their card books, so equity returns reflect the whole business, not just the trust.
 CRSP in this subscription ends 2024-12-31, so equity tests cover filings through 2024-12.
 """
 import os

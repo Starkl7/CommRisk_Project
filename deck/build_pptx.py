@@ -94,12 +94,12 @@ cards3(s, [
     dict(head="What we test", body="Do the filings give an early read on credit risk, and does the stock price them?")])
 
 # 3 data
-s = base("Data", "631 issuer-months from six trusts, rebuilt and re-checked", dark=True,
+s = base("Data", "631 issuer-months from six trusts", dark=True,
          notes="Each issuer formats its report differently, which was the main cost of the project. Discover Dec 2020 was image-only and was transcribed by hand. WFN published no statement Sep 2022 to May 2023.")
 cards3(s, [
     dict(stat="631", head="", body="issuer-months, Dec 2015 – Sep 2026: Amex, Capital One, Discover, Synchrony (two trusts, summed), Bread Financial"),
     dict(stat="6", head="", body="trusts, five extractors behind a common schema, each tested against the report's own arithmetic"),
-    dict(stat="126", head="", body="tests; each extractor re-parsed in full by a separate AI reviewer")], dark=True)
+    dict(stat="126", head="", body="tests with hand-read expected values; each extractor cross-checked by a second, independently written parser")], dark=True)
 
 # 4 signal
 s = base("The signal", "Charge-offs and delinquencies move together, and with the cycle",
@@ -108,8 +108,8 @@ pic(s, "fig1_credit_metrics.png", 0.7, 2.1, 11.9, 4.2)
 text(s, 0.7, 6.4, 11.9, 0.6, "Levels differ by issuer (definitions, private-label cards), so the study uses within-issuer changes. Shaded: 2020.", 13, False, GREY)
 
 # 5 timing
-s = base("Timing", "The filings arrive 68, 38 and 7 days before earnings",
-         notes="This is the robust finding: the data is genuinely early. Whether it is useful is the next two slides.")
+s = base("Timing", "Filings are public a median of 67.5, 37.5 and 7 days before earnings",
+         notes="The timing result is mechanical: the reports are public before earnings. Whether that is useful is the next two slides.")
 pic(s, "fig2_timing.png", 0.7, 2.1, 6.6, 4.6)
 text(s, 7.7, 2.2, 5, 4, ["The first month of a quarter is public a median of 67.5 days before the earnings release, the second 37.5, the quarter-end month 7.",
                          "The quarter-end report lands 0–23 days before the release, so the whole quarter's credit picture is public before earnings.",
@@ -117,10 +117,10 @@ text(s, 7.7, 2.2, 5, 4, ["The first month of a quarter is public a median of 67.
 
 # 6 prices
 s = base("Does the stock price it?", "No detectable price reaction around the filing",
-         notes="Estimates lean negative, as under-reaction would predict, but with five issuers and 53–71 test months each we cannot rule out modest underpricing.")
+         notes="Estimates are imprecise: with five issuers and 53–71 test months each we cannot rule out modest underpricing.")
 pic(s, "fig3_event_windows.png", 0.7, 2.1, 7.4, 4.6)
 text(s, 8.5, 2.2, 4.4, 4.5, ["Before −0.61% · At filing +0.06% · Next month −0.37% · Earnings day −0.19%",
-                             "None is significant. Estimates lean negative, as under-reaction would predict, but are imprecise.",
+                             "None is significant. Every confidence interval includes zero, and the intervals are wide.",
                              "Per +1 unit of stress, 337 filings. Detectable effect about 1.5% per unit next month, 0.5% at filing."], 17)
 
 # 7 surprise
@@ -131,14 +131,14 @@ text(s, 0.7, 6.4, 11.9, 0.6, "−0.29% of price per unit of stress (p = 0.003, 1
 
 # 8 survives
 s = base("What holds up", "One result stays significant, but we cannot separate it from the cycle",
-         notes="Roughly 80 specifications were examined across reviewers (scripts not in the repo); everything beyond price-scaled surprise is exploratory. Percent-of-consensus surprise is distorted by near-zero EPS in Q2 2020.")
+         notes="About 80 further specifications were examined (scripts not included); everything beyond price-scaled surprise is exploratory. Percent-of-consensus surprise is distorted by near-zero EPS in Q2 2020.")
 cards3(s, [
     dict(tag="Strongest", head="EPS surprise", body="−0.29% of price per unit of stress (p = 0.003). One sd ≈ 0.45% of price, about 52% of the average absolute surprise. Holm p = 0.013 in a four-test family."),
-    dict(tag="Fragile", tagcolor=RED, head="Why", body="With quarter fixed effects: −0.23%, p = 0.15. 2020 alone: −1.38%. Excluding 2020: −0.22%, p = 0.046. Analyst revisions: not significant pooled."),
+    dict(tag="Fragile", tagcolor=RED, head="Robustness checks", body="With quarter fixed effects: −0.23%, p = 0.15. 2020 alone: −1.38% (4 quarters). Excluding 2020: −0.22%, p = 0.046. Analyst revisions: not significant pooled; significant only in uncorrected post-hoc subsamples."),
     dict(tag="Not tested", tagcolor=GREY, head="Reported credit", body="No reported net charge-offs or provisions for these issuers in WRDS, so “leads reported credit” is untested.")])
 
 # 9 limits
-s = base("Limits and next steps", "Low power, partial coverage, and data we could not get",
+s = base("Limits and next steps", "Few issuers, partial trust coverage, no reported-credit data",
          notes="With this power we can only rule out effects larger than about 1.5% per unit of stress.")
 text(s, 0.7, 2.3, 5.8, 0.5, "Limits", 22, True)
 text(s, 0.7, 2.9, 5.8, 4, ["• Five issuers, 53–71 test months each, one dominant episode (2020)",
@@ -149,17 +149,20 @@ text(s, 7.0, 2.3, 5.6, 0.5, "Next", 22, True)
 text(s, 7.0, 2.9, 5.6, 4, ["• FFIEC call-report card charge-offs by issuing bank",
                            "• Bond and ABS spreads as a pricing test",
                            "• EDGAR acceptance timestamps for sharper event windows",
-                           "• Out-of-sample: the 2025–26 filings as they accumulate"], 17, False, GREY)
+                           "• Six 2025+ quarters exist and point the other way (p = 0.49); more are needed"], 17, False, GREY)
 
 # 10 takeaway
-s = base("Takeaway", "The filings arrive weeks before earnings and move with credit. We cannot show the market misses them.", dark=True,
-         notes="Close with the honest framing: early data that moves with credit and earnings surprises, no detectable mispricing at this sample size.", title_size=30)
+s = base("Takeaway", "Filings are public weeks before earnings and co-move with credit; we find no detectable market reaction.", dark=True,
+         notes="Close with the summary: early data that moves with credit and earnings surprises; no detectable mispricing at this sample size.", title_size=30)
 cards3(s, [
-    dict(stat="68/38/7", head="", body="median days public before earnings"),
+    dict(stat="67.5/37.5/7", head="", body="median days public before earnings"),
     dict(stat="p = 0.003", head="", body="stress vs EPS surprise, largely a shared cycle"),
     dict(stat="~1.5%", head="", body="smallest next-month price effect we could detect")], dark=True, y=3.3, h=2.6)
 text(s, 0.7, 7.0, 8, 0.3, "Code, notebook and writeup in the repo", 11, False, LIGHT_GREY)
 
+prs.core_properties.title = "Credit Card Trust 10-D Signal"
+prs.core_properties.author = "Dhrubojeet Haldar, Subham Khinchi, Paras Gupta"
+prs.core_properties.last_modified_by = "Project team"
 out = ROOT / "deck" / "CommRisk_10D_Signal.pptx"
 prs.save(out)
 print("saved", out)

@@ -13,10 +13,7 @@ Definitions (as reported by American Express):
   * principal_payment_rate   'Monthly Payment Rate' = principal collections / beginning principal receivables
                   * (30 / days in period), i.e. normalized to a 30-day month (reproduces to ~1e-6)
   * portfolio_yield   'Trust Portfolio Yield', annualized, read straight off the page. It is not a function of the
-                  trust totals: an independent check found it equals the invested-amount-weighted average of the
-                  per-series 'Series Adjusted Portfolio Yield' (exact to 4 decimals in 111 of 121 mappable months;
-                  9 months deviate by <=0.005 pt and 2025-11 by 0.062 pt, cause unknown). Here it is only
-                  range-checked (5-40%).
+                  trust totals, so it is only range-checked (5-40%).
 Default rates annualize by 365 / days in period; the payment rate by 30 / days. The identity checks enforce both
 for every month (observed worst-case deviation 5e-5 pt, pure 4-decimal rounding).
 

@@ -1,23 +1,14 @@
 """Do the trust reports carry information about the NEXT earnings release? (EPS surprises and analyst revisions.)
 
-Event = (issuer, fiscal quarter). For each of the quarter's three monthly trust reports filed BEFORE the earnings
+Event = (issuer, fiscal quarter). For each of the quarter's three monthly trust reports filed before the earnings
 announcement (public 68 / 38 / 7 days before, on average) the signal is `stress` (commrisk.analysis.signal).
   surprise      = (actual - last consensus mean before the announcement) / |that consensus|   [percent surprise]
   surprise_px   = same numerator scaled by the stock price (CRSP, available to 2024-12 only)
-  revision      = change in the consensus mean from the last snapshot BEFORE the filing's public_date to the last
+  revision      = change in the consensus mean from the last snapshot before the filing's public_date to the last
                   snapshot within 35 days after it (and before the announcement), scaled by |base consensus|
   surprise_resid= actual - consensus at the end of that window, i.e. the part analysts did NOT absorb after the filing
-Higher stress = worse credit, so a signal that is informative and not fully priced in consensus gives NEGATIVE betas.
-FINDINGS (see results_earnings_info.csv; an independent referee reproduced the headline numbers): the price-scaled surprise
-on the quarter-end report is -0.29% of price per unit of stress (p .003, 24 quarters, 114 events). One sd of stress
-in this sample (1.54) is -0.45% of price, about 52% of the mean absolute surprise (0.87%). Price scaling is the best of
-several scalings (percent-of-consensus p .15, beat dummy p .09), so the Holm-adjusted p in the results file (m = 4: price-
-scaled surprise, beat, revision all reports, revision first-month report) is a within-family number defined after the fact.
-The estimate keeps a similar size with quarter fixed effects (-0.23, p .15) and excluding 2020 (-0.22, p .046) but is not
-distinguishable from zero once common quarter shocks are removed, so issuer-specific information cannot be ruled out;
-2020 alone is -1.38 (p .014). Percent-of-consensus surprise is fragile (near-zero EPS in Q2 2020); revisions after the
-filing are small (all reports p .65; significant excluding 2020 and from 2022 on); the 2025+ sample is six quarters
-(percent surprise only, p .49). Provision data to test a reserve mechanism is unavailable.
+Higher stress = worse credit, so a signal that is informative and not fully priced in consensus gives negative betas.
+Results: see results_earnings_info.csv and WRITEUP.md.
 Inference: OLS with issuer fixed effects, SEs clustered by fiscal quarter (issuers announce around the same dates);
 permutation p-values shuffle stress across quarters within issuer. Percent surprises are winsorized at 1/99%.
 """
@@ -128,7 +119,7 @@ def run(ev: pd.DataFrame) -> pd.DataFrame:
     add("quarter-end, price-scaled", q3, "surprise_px")
     add("quarter-end, price-scaled, ex-2020", q3[ex20_q3 := ~q3.fpedats.between("2020-01-01", "2020-12-31")], "surprise_px")
     add("quarter-end, price-scaled, 2020 only", q3[~ex20_q3], "surprise_px")
-    add("quarter-end, price-scaled, QUARTER fixed effects", q3, "surprise_px", qfe=True)
+    add("quarter-end, price-scaled, quarter fixed effects", q3, "surprise_px", qfe=True)
     add("quarter-end, beat dummy", q3, "beat")
     add("all 3 reports, revision after filing", ev, "revision")
     add("first-month report, revision", q1, "revision")

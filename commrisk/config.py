@@ -7,13 +7,11 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw"
 PROCESSED_DIR = ROOT / "data" / "processed"
 
-# Study window: filings on or after this date (chosen 2026-11-08; skips pre-2016 formats,
-# keeps 2020 stress and 2022-23 normalization).
+# Study window start: filings on or after this date (avoids pre-2016 report formats).
 START_DATE = "2016-01-01"
 
 MAX_REQUESTS_PER_SEC = 8  # SEC limit is 10/s; stay under it
 
-# CIKs are resolved and filled in during step 2 (EDGAR company search), then verified.
 TRUSTS = {
     "amex": "American Express Credit Account Master Trust",
     "comet": "Capital One Multi-asset Execution Trust",
@@ -24,7 +22,7 @@ TRUSTS = {
 }
 
 
-# Verified CIKs only. Filled in by hand after `python -m commrisk resolve "<name>"`.
+# Verified CIKs (look up candidates with `python -m commrisk resolve "<name>"`).
 # Each was confirmed against the entity name in data.sec.gov/submissions on 2026-11-08.
 # COMET files jointly with Capital One Master Trust (922869) and Capital One Funding LLC (1162387);
 # its 10-Ds bundle several Exhibit 99 statements, so the extractor must pick COMET's own.

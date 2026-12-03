@@ -7,15 +7,15 @@ interest, principal and subordination, investor charge-off reductions and the Ex
 Definitions (as reported by Capital One):
   * receivables        End of the Month Total Receivables (principal + finance charge + AMF receivables)
   * gross_chargeoffs   'Defaulted Accounts during the Month'; rates are annualized on adjusted beginning
-                       PRINCIPAL receivables
+                       principal receivables
   * dq_*               fraction of end-of-month total receivables
   * principal_payment_rate  monthly principal collections / adjusted beginning principal receivables
   * portfolio_yield    'Collections of Finance Charge Receivables' annualized on adjusted beginning principal
-                       receivables. NOTE: Capital One's figure INCLUDES interchange and recoveries
+                       receivables. NOTE: Capital One's figure includes interchange and recoveries
                        (Discover's FCC yield excludes principal recoveries), so levels are not comparable
                        across issuers; compare changes within issuer. Because recoveries are inside this
                        yield, "yield minus net charge-offs" double counts them for COMET: use
-                       yield - recoveries*12/base, or yield minus GROSS charge-offs.
+                       yield - recoveries*12/base, or yield minus gross charge-offs.
   * base ('adjusted beginning principal receivables') = beginning principal + additional principal receivables;
                        additional principal is non-zero in 5 months (2018-02/03, 2020-07, 2022-11, 2023-06) and
                        matters in 4 (e.g. 2022-11 payment rate 46.51% on this base vs 50.89% without).

@@ -1,11 +1,11 @@
 """Synchrony's two registrants share one Exhibit 99 template, the 'Monthly Noteholder's Statement':
 
   * synchrony      Synchrony Credit Card Master Note Trust (CIK 1290098), filings 2016-01 .. 2023-05. One exhibit per
-                   series (up to 15 per filing); each repeats the SAME trust-level sections I and III, so one exhibit
+                   series (up to 15 per filing); each repeats the same trust-level sections I and III, so one exhibit
                    gives the trust's month.
   * synchrony_sit  Synchrony Card Issuance Trust (CIK 1724789), filings 2018-10 onward. One exhibit per filing.
 
-The two trusts appear to hold SEPARATE receivables pools (inference, not stated in the filings: SIT started with ~$5B of
+The two trusts appear to hold separate receivables pools (inference, not stated in the filings: SIT started with ~$5B of
 principal receivables while the Master Note Trust held ~$10B with no step at SIT's launch, and neither filing mentions the
 other), so the Synchrony series is the sum of the two, not a choice between them. Months with large account additions
 or removals (e.g. SIT 2019-12, +$1.9B) overstate rates, whose denominator is BOP receivables. That

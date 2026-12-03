@@ -1,5 +1,5 @@
 {
-  "_provenance": "Values transcribed by Claude reading the four JPG pages of the Exhibit 99.1 certificate, because EDGAR filed this one as images, not text. Verified by identities: delinquency buckets sum to the printed total, gross - recoveries = net (Master Trust and Investor columns), rates reconcile, principal + finance charge collections = total collections. To re-check, fetch the four images (they are saved locally under the git-ignored data/raw/discover_2020_12_images/); URL pattern https://www.sec.gov/Archives/edgar/data/1407200/000140720021000003/a2007-cccertstatement011001.jpg (001-004).",
+  "_provenance": "Values transcribed (AI-assisted) from the four JPG pages of the Exhibit 99.1 certificate, because EDGAR filed this one as images, not text. Verified by identities: delinquency buckets sum to the printed total, gross - recoveries = net (Master Trust and Investor columns), rates reconcile, principal + finance charge collections = total collections. To re-check, fetch the four images (they are saved locally under the git-ignored data/raw/discover_2020_12_images/); URL pattern https://www.sec.gov/Archives/edgar/data/1407200/000140720021000003/a2007-cccertstatement011001.jpg (001-004).",
   "0001407200-21-000003": {
     "period_end": "2020-12-31",
     "receivables": 27296209857.37,

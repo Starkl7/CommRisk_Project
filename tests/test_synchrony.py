@@ -1,8 +1,8 @@
 """Synchrony extractor tests (Master Note Trust 'synchrony' and Card Issuance Trust 'synchrony_sit').
 
 Fixtures are the extracted text lines of real Monthly Noteholder's Statements, cut off before section VI. Expected
-values were read by hand from the fixture text, not produced by the parser; they cover the layout variants that broke
-earlier versions (wrapped section headings, wrapped labels, wrapped header dates, a '180' bucket split from its label).
+values were read by hand from the fixture text, not produced by the parser; they cover the layout variants: wrapped
+section headings, wrapped labels, wrapped header dates, and a '180' bucket split from its label.
 """
 from pathlib import Path
 
