@@ -12,6 +12,8 @@ pip install -e ".[dev]"
 export SEC_USER_AGENT="Your Name your@email"   # required for EDGAR; never commit this
 ```
 
+**Submission note:** the zip omits the licensed WRDS extracts (`data/processed/market_*.csv`: CRSP returns, Compustat earnings dates, IBES consensus) and the 649 MB EDGAR cache (`data/raw/`). The SEC-derived panels, result tables, figures and the executed notebook are included; rerunning the market and earnings stages needs your own WRDS login.
+
 WRDS access (equity data) uses your own WRDS credentials via the `wrds` library; they are not stored here.
 
 ## Pipeline
